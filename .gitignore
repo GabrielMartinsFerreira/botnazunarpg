@@ -1,0 +1,25 @@
+node_modules/
+
+# Dados de sessão/autenticação do WhatsApp
+auth_info_baileys/
+session/
+*.key
+*.creds.json
+
+# Banco de dados com dados de usuários (privacidade)
+dados/database/users/
+dados/database/grupos/
+dados/database/backups/
+dados/database/qr-code/
+
+# Config com dados sensíveis (phone, API key) — copie config.example.json e preencha
+dados/src/config.json
+
+# Logs e arquivos temporários
+dados/logs/
+*.log
+*.tmp
+
+# Arquivos de ambiente
+.env
+.env.*

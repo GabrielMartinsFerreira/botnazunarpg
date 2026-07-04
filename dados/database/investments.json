@@ -1,0 +1,64 @@
+{
+  "bitcoin": {
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "price": 554014,
+    "change24h": 1.56,
+    "lastUpdate": 1778848325567
+  },
+  "dolar": {
+    "name": "Dólar",
+    "symbol": "USD",
+    "price": 5.444,
+    "change24h": -0.13,
+    "lastUpdate": 1778848325567
+  },
+  "acoes": {
+    "name": "Índice B3",
+    "symbol": "B3",
+    "price": 127426,
+    "change24h": -2.32,
+    "lastUpdate": 1778848325567
+  },
+  "petroleo": {
+    "name": "Petróleo Brent",
+    "symbol": "BRENT",
+    "price": 473.1,
+    "change24h": -3.07,
+    "lastUpdate": 1778848325567
+  },
+  "agro": {
+    "name": "Agro Commodities",
+    "symbol": "AGRO",
+    "price": 1876.3,
+    "change24h": -1.94,
+    "lastUpdate": 1778848325567
+  },
+  "_dailyHistory": {
+    "bitcoin": {
+      "high": 578196,
+      "low": 483820,
+      "date": "2026-07-02"
+    },
+    "dolar": {
+      "high": 6.082,
+      "low": 5.338,
+      "date": "2026-07-02"
+    },
+    "acoes": {
+      "high": 136736,
+      "low": 127426,
+      "date": "2026-07-02"
+    },
+    "petroleo": {
+      "high": 550.6,
+      "low": 455.1,
+      "date": "2026-07-02"
+    },
+    "agro": {
+      "high": 1995.1,
+      "low": 1843.4,
+      "date": "2026-07-02"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "reminders": [
+    {
+      "id": "c1d2bc6c9ad1",
+      "userId": "132234241675451@lid",
+      "chatId": "120363408029683871@g.us",
+      "createdByName": "Aizen . 鏡花水月",
+      "createdAt": "2026-05-12T19:16:11.929Z",
+      "at": 1778615171929,
+      "message": "me matar",
+      "status": "sent",
+      "sentAt": "2026-05-12T19:46:35.469Z"
+    },
+    {
+      "id": "b516fed453c0",
+      "userId": "248970764910787@lid",
+      "chatId": "120363408029683871@g.us",
+      "createdByName": "GG",
+      "createdAt": "2026-05-27T23:36:49.213Z",
+      "at": 1779925849212,
+      "message": "olhar ,pets",
+      "status": "sent",
+      "sentAt": "2026-05-27T23:51:14.767Z"
+    },
+    {
+      "id": "853589937c61",
+      "userId": "248970764910787@lid",
+      "chatId": "248970764910787@lid",
+      "createdByName": "GG",
+      "createdAt": "2026-05-30T19:02:01.848Z",
+      "at": 1780313400000,
+      "message": "pagar sushi 16.99",
+      "status": "sent",
+      "sentAt": "2026-06-01T11:30:04.136Z"
+    },
+    {
+      "id": "3e8f6bbcc8a3",
+      "userId": "248970764910787@lid",
+      "chatId": "248970764910787@lid",
+      "createdByName": "GG",
+      "createdAt": "2026-06-01T17:55:08.083Z",
+      "at": 1780347480000,
+      "message": "pegar a sacola que esta na geladeira",
+      "status": "sent",
+      "sentAt": "2026-06-02T11:44:34.523Z"
+    }
+  ]
+}

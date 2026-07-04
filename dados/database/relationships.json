@@ -1,0 +1,473 @@
+{
+  "pairs": {
+    "132234241675451@lid::87183943807087@lid": {
+      "users": [
+        "132234241675451@lid",
+        "87183943807087@lid"
+      ],
+      "status": "casamento",
+      "stages": {
+        "namoro": {
+          "since": "2026-05-10T06:38:48.203Z",
+          "requestedBy": "132234241675451@lid",
+          "acceptedBy": "87183943807087@lid",
+          "groupId": "120363303518586409@g.us",
+          "requestedAt": "2026-05-10T06:38:18.578Z",
+          "acceptedAt": "2026-05-10T06:38:48.203Z"
+        },
+        "brincadeira": {
+          "since": "2026-05-10T06:38:48.203Z",
+          "requestedBy": "132234241675451@lid",
+          "acceptedBy": "87183943807087@lid",
+          "groupId": "120363303518586409@g.us",
+          "requestedAt": "2026-05-10T06:38:18.578Z",
+          "acceptedAt": "2026-05-10T06:38:48.203Z"
+        },
+        "casamento": {
+          "since": "2026-05-15T10:46:07.214Z",
+          "requestedBy": "132234241675451@lid",
+          "acceptedBy": "87183943807087@lid",
+          "groupId": "120363401717691842@g.us",
+          "requestedAt": "2026-05-15T10:45:20.735Z",
+          "acceptedAt": "2026-05-15T10:46:07.214Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "132234241675451@lid",
+          "acceptedBy": "87183943807087@lid",
+          "requestedAt": "2026-05-10T06:38:18.578Z",
+          "acceptedAt": "2026-05-10T06:38:48.203Z"
+        },
+        {
+          "type": "casamento",
+          "requestedBy": "132234241675451@lid",
+          "acceptedBy": "87183943807087@lid",
+          "requestedAt": "2026-05-15T10:45:20.735Z",
+          "acceptedAt": "2026-05-15T10:46:07.214Z"
+        }
+      ],
+      "createdAt": "2026-05-10T06:38:48.203Z",
+      "updatedAt": "2026-05-15T10:46:07.214Z",
+      "terminatedAt": null,
+      "terminatedBy": null,
+      "lastStatus": "casamento"
+    },
+    "212249180405964@lid::88004618117369@lid": {
+      "users": [
+        "88004618117369@lid",
+        "212249180405964@lid"
+      ],
+      "status": "casamento",
+      "stages": {
+        "namoro": {
+          "since": "2026-05-11T04:52:46.554Z",
+          "requestedBy": "88004618117369@lid",
+          "acceptedBy": "212249180405964@lid",
+          "groupId": "120363303518586409@g.us",
+          "requestedAt": "2026-05-11T04:52:34.936Z",
+          "acceptedAt": "2026-05-11T04:52:46.554Z"
+        },
+        "brincadeira": {
+          "since": "2026-05-11T04:52:46.554Z",
+          "requestedBy": "88004618117369@lid",
+          "acceptedBy": "212249180405964@lid",
+          "groupId": "120363303518586409@g.us",
+          "requestedAt": "2026-05-11T04:52:34.936Z",
+          "acceptedAt": "2026-05-11T04:52:46.554Z"
+        },
+        "casamento": {
+          "since": "2026-05-28T04:38:31.918Z",
+          "requestedBy": "88004618117369@lid",
+          "acceptedBy": "212249180405964@lid",
+          "groupId": "120363408029683871@g.us",
+          "requestedAt": "2026-05-28T04:38:26.333Z",
+          "acceptedAt": "2026-05-28T04:38:31.918Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "88004618117369@lid",
+          "acceptedBy": "212249180405964@lid",
+          "requestedAt": "2026-05-11T04:52:34.936Z",
+          "acceptedAt": "2026-05-11T04:52:46.554Z"
+        },
+        {
+          "type": "casamento",
+          "requestedBy": "88004618117369@lid",
+          "acceptedBy": "212249180405964@lid",
+          "requestedAt": "2026-05-28T04:38:26.333Z",
+          "acceptedAt": "2026-05-28T04:38:31.918Z"
+        }
+      ],
+      "createdAt": "2026-05-11T04:52:46.554Z",
+      "updatedAt": "2026-05-28T04:38:31.918Z",
+      "terminatedAt": null,
+      "terminatedBy": null,
+      "lastStatus": "casamento"
+    },
+    "2182497730629@lid::248970764910787@lid": {
+      "users": [
+        "2182497730629@lid",
+        "248970764910787@lid"
+      ],
+      "status": "casamento",
+      "stages": {
+        "namoro": {
+          "since": "2026-05-31T02:55:03.705Z",
+          "requestedBy": "2182497730629@lid",
+          "acceptedBy": "248970764910787@lid",
+          "groupId": "120363410738317548@g.us",
+          "requestedAt": "2026-05-31T02:54:46.133Z",
+          "acceptedAt": "2026-05-31T02:55:03.705Z"
+        },
+        "brincadeira": {
+          "since": "2026-05-31T02:55:03.705Z",
+          "requestedBy": "2182497730629@lid",
+          "acceptedBy": "248970764910787@lid",
+          "groupId": "120363410738317548@g.us",
+          "requestedAt": "2026-05-31T02:54:46.133Z",
+          "acceptedAt": "2026-05-31T02:55:03.705Z"
+        },
+        "casamento": {
+          "since": "2026-06-02T14:53:16.447Z",
+          "requestedBy": "2182497730629@lid",
+          "acceptedBy": "248970764910787@lid",
+          "groupId": "120363410738317548@g.us",
+          "requestedAt": "2026-06-02T14:53:10.398Z",
+          "acceptedAt": "2026-06-02T14:53:16.447Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "2182497730629@lid",
+          "acceptedBy": "248970764910787@lid",
+          "requestedAt": "2026-05-31T02:54:46.133Z",
+          "acceptedAt": "2026-05-31T02:55:03.705Z"
+        },
+        {
+          "type": "casamento",
+          "requestedBy": "2182497730629@lid",
+          "acceptedBy": "248970764910787@lid",
+          "requestedAt": "2026-06-02T14:53:10.398Z",
+          "acceptedAt": "2026-06-02T14:53:16.447Z"
+        }
+      ],
+      "createdAt": "2026-05-31T02:55:03.705Z",
+      "updatedAt": "2026-06-02T14:53:16.447Z",
+      "terminatedAt": null,
+      "terminatedBy": null,
+      "lastStatus": "casamento"
+    },
+    "190705825792072@lid::99227384463570@lid": {
+      "users": [
+        "190705825792072@lid",
+        "99227384463570@lid"
+      ],
+      "status": "namoro",
+      "stages": {
+        "namoro": {
+          "since": "2026-06-17T14:40:36.597Z",
+          "requestedBy": "190705825792072@lid",
+          "acceptedBy": "99227384463570@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-17T14:39:48.566Z",
+          "acceptedAt": "2026-06-17T14:40:36.597Z"
+        },
+        "brincadeira": {
+          "since": "2026-06-17T14:40:36.597Z",
+          "requestedBy": "190705825792072@lid",
+          "acceptedBy": "99227384463570@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-17T14:39:48.566Z",
+          "acceptedAt": "2026-06-17T14:40:36.597Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "190705825792072@lid",
+          "acceptedBy": "99227384463570@lid",
+          "requestedAt": "2026-06-17T14:39:48.566Z",
+          "acceptedAt": "2026-06-17T14:40:36.597Z"
+        }
+      ],
+      "createdAt": "2026-06-17T14:40:36.597Z",
+      "updatedAt": "2026-06-17T14:40:36.597Z",
+      "terminatedAt": null,
+      "terminatedBy": null,
+      "lastStatus": "namoro"
+    },
+    "212781672431750@lid::260980114247717@lid": {
+      "users": [
+        "212781672431750@lid",
+        "260980114247717@lid"
+      ],
+      "status": "casamento",
+      "stages": {
+        "namoro": {
+          "since": "2026-06-22T21:50:00.276Z",
+          "requestedBy": "212781672431750@lid",
+          "acceptedBy": "260980114247717@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-22T21:49:45.955Z",
+          "acceptedAt": "2026-06-22T21:50:00.276Z"
+        },
+        "brincadeira": {
+          "since": "2026-06-22T21:50:00.276Z",
+          "requestedBy": "212781672431750@lid",
+          "acceptedBy": "260980114247717@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-22T21:49:45.955Z",
+          "acceptedAt": "2026-06-22T21:50:00.276Z"
+        },
+        "casamento": {
+          "since": "2026-06-24T23:44:35.747Z",
+          "requestedBy": "212781672431750@lid",
+          "acceptedBy": "260980114247717@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-24T23:43:39.944Z",
+          "acceptedAt": "2026-06-24T23:44:35.747Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "212781672431750@lid",
+          "acceptedBy": "260980114247717@lid",
+          "requestedAt": "2026-06-22T21:49:45.955Z",
+          "acceptedAt": "2026-06-22T21:50:00.276Z"
+        },
+        {
+          "type": "casamento",
+          "requestedBy": "212781672431750@lid",
+          "acceptedBy": "260980114247717@lid",
+          "requestedAt": "2026-06-24T23:43:39.944Z",
+          "acceptedAt": "2026-06-24T23:44:35.747Z"
+        },
+        {
+          "type": "traicao",
+          "traitor": "212781672431750@lid",
+          "victim": "260980114247717@lid",
+          "accomplice": "19783357562994@lid",
+          "date": "2026-06-30T01:14:45.726Z",
+          "groupId": "120363426056359053@g.us",
+          "previousStatus": "casamento"
+        },
+        {
+          "type": "traicao",
+          "traitor": "260980114247717@lid",
+          "victim": "212781672431750@lid",
+          "accomplice": "2182497730629@lid",
+          "date": "2026-06-30T01:17:08.898Z",
+          "groupId": "120363426056359053@g.us",
+          "previousStatus": "casamento"
+        }
+      ],
+      "createdAt": "2026-06-22T21:50:00.276Z",
+      "updatedAt": "2026-06-24T23:44:35.747Z",
+      "terminatedAt": null,
+      "terminatedBy": null,
+      "lastStatus": "casamento",
+      "betrayals": {
+        "212781672431750@lid": 1,
+        "260980114247717@lid": 1
+      },
+      "lastBetrayal": {
+        "date": "2026-06-30T01:17:08.898Z",
+        "traitor": "260980114247717@lid",
+        "victim": "212781672431750@lid",
+        "accomplice": "2182497730629@lid"
+      }
+    }
+  },
+  "archived": [
+    {
+      "users": [
+        "248970764910787@lid",
+        "2182497730629@lid"
+      ],
+      "status": "terminado",
+      "stages": {
+        "namoro": {
+          "since": "2026-05-27T19:14:58.027Z",
+          "requestedBy": "248970764910787@lid",
+          "acceptedBy": "2182497730629@lid",
+          "groupId": "120363408029683871@g.us",
+          "requestedAt": "2026-05-27T19:14:53.684Z",
+          "acceptedAt": "2026-05-27T19:14:58.027Z"
+        },
+        "brincadeira": {
+          "since": "2026-05-27T19:14:58.027Z",
+          "requestedBy": "248970764910787@lid",
+          "acceptedBy": "2182497730629@lid",
+          "groupId": "120363408029683871@g.us",
+          "requestedAt": "2026-05-27T19:14:53.684Z",
+          "acceptedAt": "2026-05-27T19:14:58.027Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "248970764910787@lid",
+          "acceptedBy": "2182497730629@lid",
+          "requestedAt": "2026-05-27T19:14:53.684Z",
+          "acceptedAt": "2026-05-27T19:14:58.027Z"
+        },
+        {
+          "type": "termino",
+          "previousStatus": "namoro",
+          "triggeredBy": "248970764910787@lid",
+          "endedAt": "2026-05-28T19:25:42.593Z"
+        }
+      ],
+      "createdAt": "2026-05-27T19:14:58.027Z",
+      "updatedAt": "2026-05-27T19:14:58.027Z",
+      "terminatedAt": "2026-05-28T19:25:42.593Z",
+      "terminatedBy": "248970764910787@lid",
+      "lastStatus": "namoro",
+      "finalStatus": "namoro"
+    },
+    {
+      "users": [
+        "59258116780158@lid",
+        "212781672431750@lid"
+      ],
+      "status": "terminado",
+      "stages": {
+        "namoro": {
+          "since": "2026-06-01T01:59:48.358Z",
+          "requestedBy": "59258116780158@lid",
+          "acceptedBy": "212781672431750@lid",
+          "groupId": "120363410738317548@g.us",
+          "requestedAt": "2026-06-01T01:59:19.735Z",
+          "acceptedAt": "2026-06-01T01:59:48.358Z"
+        },
+        "brincadeira": {
+          "since": "2026-06-01T01:59:48.358Z",
+          "requestedBy": "59258116780158@lid",
+          "acceptedBy": "212781672431750@lid",
+          "groupId": "120363410738317548@g.us",
+          "requestedAt": "2026-06-01T01:59:19.735Z",
+          "acceptedAt": "2026-06-01T01:59:48.358Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "59258116780158@lid",
+          "acceptedBy": "212781672431750@lid",
+          "requestedAt": "2026-06-01T01:59:19.735Z",
+          "acceptedAt": "2026-06-01T01:59:48.358Z"
+        },
+        {
+          "type": "termino",
+          "previousStatus": "namoro",
+          "triggeredBy": "212781672431750@lid",
+          "endedAt": "2026-06-03T17:07:10.764Z"
+        }
+      ],
+      "createdAt": "2026-06-01T01:59:48.358Z",
+      "updatedAt": "2026-06-01T01:59:48.358Z",
+      "terminatedAt": "2026-06-03T17:07:10.764Z",
+      "terminatedBy": "212781672431750@lid",
+      "lastStatus": "namoro",
+      "finalStatus": "namoro"
+    },
+    {
+      "users": [
+        "195305802858546@lid",
+        "173366623400182@lid"
+      ],
+      "status": "terminado",
+      "stages": {
+        "namoro": {
+          "since": "2026-06-13T21:22:31.534Z",
+          "requestedBy": "195305802858546@lid",
+          "acceptedBy": "173366623400182@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-13T21:22:28.139Z",
+          "acceptedAt": "2026-06-13T21:22:31.534Z"
+        },
+        "brincadeira": {
+          "since": "2026-06-13T21:22:31.534Z",
+          "requestedBy": "195305802858546@lid",
+          "acceptedBy": "173366623400182@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-13T21:22:28.139Z",
+          "acceptedAt": "2026-06-13T21:22:31.534Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "195305802858546@lid",
+          "acceptedBy": "173366623400182@lid",
+          "requestedAt": "2026-06-13T21:22:28.139Z",
+          "acceptedAt": "2026-06-13T21:22:31.534Z"
+        },
+        {
+          "type": "termino",
+          "previousStatus": "namoro",
+          "triggeredBy": "195305802858546@lid",
+          "endedAt": "2026-06-15T13:56:17.303Z"
+        }
+      ],
+      "createdAt": "2026-06-13T21:22:31.534Z",
+      "updatedAt": "2026-06-13T21:22:31.534Z",
+      "terminatedAt": "2026-06-15T13:56:17.303Z",
+      "terminatedBy": "195305802858546@lid",
+      "lastStatus": "namoro",
+      "finalStatus": "namoro"
+    },
+    {
+      "users": [
+        "6945700327498@lid",
+        "237872552640734@lid"
+      ],
+      "status": "terminado",
+      "stages": {
+        "namoro": {
+          "since": "2026-06-29T02:02:44.274Z",
+          "requestedBy": "6945700327498@lid",
+          "acceptedBy": "237872552640734@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-29T02:02:34.602Z",
+          "acceptedAt": "2026-06-29T02:02:44.274Z"
+        },
+        "brincadeira": {
+          "since": "2026-06-29T02:02:44.274Z",
+          "requestedBy": "6945700327498@lid",
+          "acceptedBy": "237872552640734@lid",
+          "groupId": "120363426056359053@g.us",
+          "requestedAt": "2026-06-29T02:02:34.602Z",
+          "acceptedAt": "2026-06-29T02:02:44.274Z"
+        }
+      },
+      "history": [
+        {
+          "type": "namoro",
+          "requestedBy": "6945700327498@lid",
+          "acceptedBy": "237872552640734@lid",
+          "requestedAt": "2026-06-29T02:02:34.602Z",
+          "acceptedAt": "2026-06-29T02:02:44.274Z"
+        },
+        {
+          "type": "termino",
+          "previousStatus": "namoro",
+          "triggeredBy": "237872552640734@lid",
+          "endedAt": "2026-06-30T16:42:40.664Z"
+        }
+      ],
+      "createdAt": "2026-06-29T02:02:44.274Z",
+      "updatedAt": "2026-06-29T02:02:44.274Z",
+      "terminatedAt": "2026-06-30T16:42:40.664Z",
+      "terminatedBy": "237872552640734@lid",
+      "lastStatus": "namoro",
+      "finalStatus": "namoro"
+    }
+  ]
+}

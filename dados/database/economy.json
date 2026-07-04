@@ -1,0 +1,4467 @@
+{
+  "users": {
+    "248970764910787@lid": {
+      "wallet": 4511077,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1780272335548,
+        "hunt": 1780337882330,
+        "explore": 1780337466090,
+        "fish": 1780337291411,
+        "daily": 1780494505346
+      },
+      "inventory": {
+        "espada_diamante": 1,
+        "elmo_aco": 1,
+        "armadura_ferro": 1,
+        "escudo_ferro": 1,
+        "luvas_aco": 1,
+        "battle_potion": 0,
+        "amuleto_protecao": 1,
+        "botas_aco": 1,
+        "dragonslayer": 0,
+        "pet_armor": 2,
+        "pet_ring": 2,
+        "pet_shield": 0,
+        "evolution_stone": 0,
+        "vault": 1000,
+        "stellar_mantle": 0,
+        "void_crystal": 0,
+        "astralion_soul": 0,
+        "acessorio_supremo": 0,
+        "peitoral_mithril": 0,
+        "escudo_mithril": 0,
+        "espada_mithril": 0,
+        "botas_mithril": 0,
+        "elmo_mithril": 0,
+        "pedra_suprema": 0,
+        "pedra_divina": 0
+      },
+      "items": {},
+      "job": "gerente",
+      "tools": {},
+      "materials": {
+        "madeira": 0,
+        "ferro": 0,
+        "couro": 0,
+        "cristal": 1152
+      },
+      "challenge": {
+        "expiresAt": 1781492399999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 3,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 5,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 6,
+            "progress": 0
+          }
+        ],
+        "reward": 350,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1780887599999,
+        "tasks": [
+          {
+            "type": "crimeSuccess",
+            "target": 24,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 16,
+            "progress": 1
+          },
+          {
+            "type": "explore",
+            "target": 23,
+            "progress": 1
+          },
+          {
+            "type": "work",
+            "target": 18,
+            "progress": 0
+          }
+        ],
+        "reward": 3027,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 82,
+            "progress": 1
+          },
+          {
+            "type": "fish",
+            "target": 93,
+            "progress": 1
+          },
+          {
+            "type": "work",
+            "target": 85,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 72,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 86,
+            "progress": 0
+          }
+        ],
+        "reward": 16393,
+        "claimed": false
+      },
+      "level": 46,
+      "exp": 8376787439,
+      "prestige": 0,
+      "classe": "guerreiro",
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 958,
+      "hp": 100,
+      "maxHp": 438,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 63,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 168,
+      "defenseBonus": 255,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 4
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 3
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 2
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 3
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Astralion Divino Supremo",
+          "emoji": "🌟💥",
+          "type": "astralion",
+          "hp": 1,
+          "maxHp": 501330,
+          "attack": 99999,
+          "defense": 82420,
+          "speed": 9999,
+          "element": "astral",
+          "level": 350,
+          "exp": 582715,
+          "evolutions": 6,
+          "hunger": 86,
+          "mood": 93,
+          "wins": 56,
+          "losses": 9,
+          "equipment": {
+            "weapon": "void_crystal",
+            "potion": "battle_potion",
+            "armor": "stellar_mantle",
+            "shield": "pet_shield",
+            "accessory": "astralion_soul"
+          },
+          "lastUpdate": 1781744209295,
+          "lastTrain": 1780428652203,
+          "cost": 5000
+        }
+      ],
+      "lastPetBattle": 1780928045933,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 102,
+      "battlesLost": 1,
+      "lotteryTickets": 0,
+      "createdAt": 1780183747376,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "premiumItems": {
+        "mascote_raro": 1,
+        "multiplicador_xp": 1,
+        "astralion": 1
+      },
+      "stats": {
+        "totalWork": 4,
+        "workCount": 4,
+        "totalExplore": 2,
+        "exploreCount": 2,
+        "totalFish": 3,
+        "fishCount": 3,
+        "bossesDefeated": 1
+      },
+      "ingredients": {
+        "carne": 3,
+        "peixe": 6
+      },
+      "streak": {
+        "count": 3,
+        "lastClaim": 1780408105346,
+        "record": 3
+      },
+      "lastGinasio": 1781493193151,
+      "attack": 110,
+      "lastDuel": 1780660834236,
+      "lastDungeon": 1781035175607,
+      "equipment": {
+        "armor": "peitoral_mithril",
+        "helmet": "elmo_mithril",
+        "boots": "botas_mithril",
+        "shield": "escudo_mithril",
+        "accessory": "acessorio_supremo",
+        "weapon": "espada_mithril"
+      },
+      "weaponData": {
+        "espada_diamante": {
+          "id": "espada_diamante",
+          "name": "Espada de Diamante",
+          "emoji": "⚔️",
+          "attack": 75,
+          "enchant": 9
+        },
+        "espada_mithril": {
+          "id": "espada_mithril",
+          "name": "Espada de Mithril",
+          "emoji": "⚔️",
+          "attack": 115,
+          "enchant": 9
+        }
+      },
+      "investments": {},
+      "classeBonuses": {
+        "attack": 20,
+        "defense": 10
+      },
+      "lastColiseu": 1781534052889,
+      "lastCastelo": 1781484927783,
+      "lastArena": 1780942810750,
+      "investmentAvgPrice": {},
+      "xpMultiplier": 2,
+      "lastBoss": 1780310036450,
+      "abismo": {
+        "level": 29,
+        "record": 28,
+        "cooldownUntil": 1781141924641
+      },
+      "portalTreinamento": true,
+      "achievements": {}
+    },
+    "2182497730629@lid": {
+      "wallet": 208503,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1781812636613,
+        "hunt": 1780185093613,
+        "explore": 1780184678061,
+        "fish": 1780184505091
+      },
+      "inventory": {
+        "espada_diamante": 1,
+        "armadura_aco": 1,
+        "escudo_ferro": 1,
+        "botas_aco": 1,
+        "elmo_aco": 0,
+        "anel_ouro": 1,
+        "dragonslayer": 1,
+        "pet_armor": 1,
+        "pet_ring": 1,
+        "pet_shield": 1,
+        "battle_potion": 0,
+        "evolution_stone": 0,
+        "vault": 130,
+        "void_crystal": 1,
+        "astralion_soul": 0,
+        "stellar_mantle": 0,
+        "acessorio_supremo": 0,
+        "peitoral_mithril": 0,
+        "escudo_mithril": 0,
+        "espada_mithril": 0
+      },
+      "items": {},
+      "job": "gerente",
+      "tools": {},
+      "materials": {
+        "couro": 200,
+        "linha": 2,
+        "ferro": 185,
+        "madeira": 220,
+        "cristal": 10
+      },
+      "challenge": {
+        "expiresAt": 1781837999999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 4,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 4,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 4,
+            "progress": 0
+          }
+        ],
+        "reward": 567,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1782097199999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 23,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 15,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 28,
+            "progress": 2
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 28,
+            "progress": 0
+          }
+        ],
+        "reward": 3612,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 65,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 96,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 67,
+            "progress": 9
+          },
+          {
+            "type": "fish",
+            "target": 88,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 75,
+            "progress": 0
+          }
+        ],
+        "reward": 19204,
+        "claimed": false
+      },
+      "level": 35,
+      "exp": 11594321,
+      "prestige": 0,
+      "classe": "guerreiro",
+      "clan": null,
+      "house": null,
+      "family": {
+        "spouse": null,
+        "children": [],
+        "parents": [
+          "59258116780158@lid",
+          "212781672431750@lid"
+        ],
+        "siblings": []
+      },
+      "power": 773,
+      "hp": 100,
+      "maxHp": 295,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 63,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 148,
+      "defenseBonus": 202,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 12
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 1
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 1
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 1
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Hinata",
+          "emoji": "🦄💥",
+          "type": "mascote_raro",
+          "hp": 2345,
+          "maxHp": 2345,
+          "attack": 518,
+          "defense": 309,
+          "speed": 75,
+          "element": "normal",
+          "level": 102,
+          "exp": 6546,
+          "evolutions": 3,
+          "hunger": 39,
+          "mood": 85,
+          "wins": 101,
+          "losses": 11,
+          "equipment": {
+            "potion": "battle_potion",
+            "shield": "pet_shield",
+            "armor": "stellar_mantle",
+            "accessory": "astralion_soul",
+            "weapon": "void_crystal"
+          },
+          "lastUpdate": 1781708942651,
+          "lastTrain": 1780309567189,
+          "cost": 5000
+        },
+        {
+          "name": "Юки",
+          "emoji": "🌟⭐",
+          "type": "astralion",
+          "hp": 1,
+          "maxHp": 1173,
+          "attack": 279,
+          "defense": 185,
+          "speed": 100,
+          "element": "astral",
+          "level": 26,
+          "exp": 1990,
+          "evolutions": 1,
+          "hunger": 83,
+          "mood": 95,
+          "wins": 6,
+          "losses": 1,
+          "equipment": {
+            "accessory": "astralion_soul",
+            "weapon": "void_crystal",
+            "armor": "stellar_mantle",
+            "potion": "battle_potion",
+            "shield": "pet_shield"
+          },
+          "lastUpdate": 1781708939504,
+          "lastTrain": 0,
+          "cost": 5000,
+          "premium": true,
+          "mythic": true,
+          "desc": "Soberano das Estrelas — poder mítico absoluto"
+        }
+      ],
+      "lastPetBattle": 1781123047540,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 207,
+      "battlesLost": 7,
+      "lotteryTickets": 0,
+      "createdAt": 1780183766742,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "premiumItems": {
+        "mascote_raro": 1,
+        "multiplicador_xp": 1,
+        "astralion": 1
+      },
+      "stats": {
+        "totalWork": 12,
+        "workCount": 12,
+        "totalExplore": 1,
+        "exploreCount": 1,
+        "totalFish": 1,
+        "fishCount": 1,
+        "bossesDefeated": 3
+      },
+      "ingredients": {
+        "carne": 1,
+        "peixe": 4
+      },
+      "attack": 112,
+      "lastGinasio": 1780928279611,
+      "lastDungeon": 1780835860969,
+      "lastArena": 1780748953279,
+      "equipment": {
+        "weapon": "espada_mithril",
+        "armor": "peitoral_mithril",
+        "helmet": "elmo_aco",
+        "boots": "botas_aco",
+        "shield": "escudo_mithril",
+        "accessory": "acessorio_supremo"
+      },
+      "classeBonuses": {
+        "attack": 20,
+        "defense": 10
+      },
+      "weaponData": {
+        "espada_diamante": {
+          "id": "espada_diamante",
+          "name": "Espada de Diamante",
+          "emoji": "⚔️",
+          "attack": 75,
+          "enchant": 9
+        },
+        "espada_mithril": {
+          "id": "espada_mithril",
+          "name": "Espada de Mithril",
+          "emoji": "⚔️",
+          "attack": 115,
+          "enchant": 9
+        }
+      },
+      "lastColiseu": 1781708951202,
+      "investments": {},
+      "investmentAvgPrice": {},
+      "xpMultiplier": 2,
+      "lastCastelo": 1781708966535,
+      "lastDuel": 1780835739509,
+      "lastBoss": 1780835693087,
+      "taxes": {
+        "lastPaid": 0,
+        "totalPaid": 0,
+        "exempt": false
+      },
+      "abismo": {
+        "level": 14,
+        "record": 43,
+        "cooldownUntil": 1780887341231
+      }
+    },
+    "100116006473750@lid": {
+      "wallet": 60000,
+      "bank": 977778,
+      "cooldowns": {
+        "fish": 1780886162191,
+        "hunt": 1780958189961,
+        "work": 1780957774280,
+        "daily": 1780845559188,
+        "rob": 1781656829522,
+        "explore": 1780279605092,
+        "crime": 1780280516783,
+        "mine": 1780957477682,
+        "cook": 1780857863544,
+        "bet": 1780686832803
+      },
+      "inventory": {
+        "vault": 3384,
+        "dragonslayer": 0,
+        "espada_diamante": 0,
+        "arco_reforcado": 1,
+        "rod": 1,
+        "armadura_aco": 1,
+        "escudo_ferro": 1,
+        "elmo_aco": 1,
+        "botas_aco": 1,
+        "anel_ouro": 1,
+        "pet_sword": 1,
+        "pet_armor": 2,
+        "pet_shield": 1,
+        "pet_ring": 3,
+        "battle_potion": 0,
+        "evolution_stone": 1,
+        "stellar_mantle": 0,
+        "void_crystal": 0,
+        "amuleto_protecao": 1,
+        "espada_mithril": 0,
+        "escudo_mithril": 0,
+        "peitoral_mithril": 0,
+        "acessorio_supremo": 0,
+        "elmo_mithril": 0,
+        "botas_mithril": 0
+      },
+      "items": {},
+      "job": "gerente",
+      "tools": {
+        "pickaxe": {
+          "tier": "diamante",
+          "dur": 148,
+          "max": 150,
+          "key": "pickaxe_diamante"
+        }
+      },
+      "materials": {
+        "madeira": 1148,
+        "linha": 6,
+        "couro": 1170,
+        "corda": 4,
+        "cristal": 123,
+        "ferro": 1130,
+        "pedra": 7,
+        "carvao": 2,
+        "diamante": 1
+      },
+      "challenge": {
+        "expiresAt": 1781665199999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 6,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 5,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 6,
+            "progress": 0
+          }
+        ],
+        "reward": 538,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1781492399999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 22,
+            "progress": 0
+          },
+          {
+            "type": "mine",
+            "target": 21,
+            "progress": 1
+          },
+          {
+            "type": "work",
+            "target": 16,
+            "progress": 2
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 18,
+            "progress": 0
+          }
+        ],
+        "reward": 3716,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 69,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 93,
+            "progress": 9
+          },
+          {
+            "type": "work",
+            "target": 78,
+            "progress": 12
+          },
+          {
+            "type": "hunt",
+            "target": 97,
+            "progress": 9
+          },
+          {
+            "type": "mine",
+            "target": 62,
+            "progress": 2
+          }
+        ],
+        "reward": 18380,
+        "claimed": false
+      },
+      "level": 31,
+      "exp": 13965944,
+      "prestige": 0,
+      "classe": "guerreiro",
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 744,
+      "hp": 100,
+      "maxHp": 438,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 58,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 179,
+      "defenseBonus": 255,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 2
+        },
+        "working": {
+          "level": 1,
+          "xp": 21
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 18
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 7
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 16
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Mascote Raro",
+          "emoji": "🦄",
+          "type": "mascote_raro",
+          "hp": 1237,
+          "maxHp": 1237,
+          "attack": 257,
+          "defense": 139,
+          "speed": 25,
+          "element": "normal",
+          "level": 72,
+          "exp": 4561,
+          "evolutions": 0,
+          "hunger": 31,
+          "mood": 86,
+          "wins": 86,
+          "losses": 31,
+          "equipment": {
+            "weapon": "void_crystal",
+            "armor": "stellar_mantle",
+            "shield": "pet_shield",
+            "potion": "battle_potion"
+          },
+          "lastUpdate": 1780959793334,
+          "lastTrain": 1780956800668,
+          "cost": 5000
+        }
+      ],
+      "lastPetBattle": 1780956813062,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 267,
+      "battlesLost": 18,
+      "lotteryTickets": 0,
+      "createdAt": 1780183804496,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "lastDuel": 1781567665975,
+      "premiumItems": {
+        "mascote_raro": 1,
+        "multiplicador_xp": 1
+      },
+      "ingredients": {
+        "peixe": 41,
+        "carne": 20,
+        "arroz": 10
+      },
+      "stats": {
+        "totalFish": 18,
+        "fishCount": 18,
+        "totalWork": 21,
+        "workCount": 21,
+        "totalExplore": 7,
+        "exploreCount": 7,
+        "totalMine": 2,
+        "mineCount": 2,
+        "bossesDefeated": 7
+      },
+      "lastArena": 1780959817664,
+      "streak": {
+        "count": 1,
+        "lastClaim": 1780759159188,
+        "record": 1
+      },
+      "attack": 102,
+      "lastGinasio": 1780959779383,
+      "lastDungeon": 1780954878739,
+      "equipment": {
+        "armor": "peitoral_mithril",
+        "helmet": "elmo_mithril",
+        "boots": "botas_mithril",
+        "shield": "escudo_mithril",
+        "accessory": "acessorio_supremo",
+        "weapon": "espada_mithril"
+      },
+      "weaponData": {
+        "espada_mithril": {
+          "id": "espada_mithril",
+          "name": "Espada de Mithril",
+          "emoji": "⚔️",
+          "attack": 126,
+          "enchant": 7
+        }
+      },
+      "lastColiseu": 1780959793334,
+      "farm": {
+        "plots": [],
+        "maxPlots": 4,
+        "lastExpansion": 0
+      },
+      "classeBonuses": {
+        "attack": 20,
+        "defense": 10
+      },
+      "lastBoss": 1780954892514,
+      "lastCastelo": 1780959799031,
+      "xpMultiplier": 2,
+      "cookedFood": {
+        "sushi": 0
+      },
+      "abismo": {
+        "level": 19,
+        "record": 18,
+        "cooldownUntil": 1780957420584
+      },
+      "investments": {},
+      "investmentAvgPrice": {}
+    },
+    "99820022808704@lid": {
+      "wallet": 3169670,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1780717223767
+      },
+      "inventory": {
+        "armadura_aco": 0,
+        "elmo_aco": 0,
+        "botas_aco": 0,
+        "espada_diamante": 1,
+        "anel_ouro": 0,
+        "escudo_ferro": 0,
+        "dragonslayer": 0,
+        "espada_mithril": 0
+      },
+      "items": {},
+      "job": null,
+      "tools": {},
+      "materials": {
+        "ferro": 247,
+        "madeira": 222,
+        "couro": 206,
+        "cristal": 11
+      },
+      "challenge": {
+        "expiresAt": 1780801199999,
+        "tasks": [
+          {
+            "type": "fish",
+            "target": 7,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 6,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 4,
+            "progress": 0
+          }
+        ],
+        "reward": 538,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1780887599999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 23,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 29,
+            "progress": 4
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 22,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 29,
+            "progress": 0
+          }
+        ],
+        "reward": 4262,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 99,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 60,
+            "progress": 4
+          },
+          {
+            "type": "explore",
+            "target": 77,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 65,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 76,
+            "progress": 0
+          }
+        ],
+        "reward": 16004,
+        "claimed": false
+      },
+      "level": 35,
+      "exp": 2275680,
+      "prestige": 0,
+      "classe": "guerreiro",
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 763,
+      "hp": 100,
+      "maxHp": 217,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 61,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 138,
+      "defenseBonus": 93,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 4
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 0
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 0
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 0
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [],
+      "lastPetBattle": 1780608943599,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 88,
+      "battlesLost": 3,
+      "lotteryTickets": 0,
+      "createdAt": 1780183804496,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "premiumItems": {
+        "multiplicador_xp": 1
+      },
+      "attack": 111,
+      "lastGinasio": 1780928267284,
+      "lastDungeon": 1780749050062,
+      "lastArena": 1780749045978,
+      "equipment": {
+        "armor": "armadura_aco",
+        "helmet": "elmo_aco",
+        "boots": "botas_aco",
+        "shield": "escudo_ferro",
+        "accessory": "anel_ouro",
+        "weapon": "espada_mithril"
+      },
+      "classeBonuses": {
+        "attack": 20,
+        "defense": 10
+      },
+      "weaponData": {
+        "espada_diamante": {
+          "id": "espada_diamante",
+          "name": "Espada de Diamante",
+          "emoji": "⚔️",
+          "attack": 65,
+          "enchant": 7
+        },
+        "espada_mithril": {
+          "id": "espada_mithril",
+          "name": "Espada de Mithril",
+          "emoji": "⚔️",
+          "attack": 126,
+          "enchant": 7
+        }
+      },
+      "lastColiseu": 1780769424915,
+      "xpMultiplier": 2,
+      "investments": {},
+      "stats": {
+        "totalWork": 4,
+        "workCount": 4
+      },
+      "abismo": {
+        "level": 23,
+        "record": 37,
+        "cooldownUntil": 1780949192585
+      },
+      "lastDuel": 1780962787189
+    },
+    "131499735138534@lid": {
+      "wallet": 0,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1780185042004,
+        "hunt": 1780185463077,
+        "fish": 1780184867843,
+        "daily": 1780270552788
+      },
+      "inventory": {
+        "espada_diamante": 0,
+        "botas_aco": 1,
+        "elmo_aco": 0,
+        "armadura_ferro": 0,
+        "escudo_ferro": 0,
+        "luvas_aco": 0,
+        "battle_potion": 1,
+        "dragonslayer": 0
+      },
+      "items": {},
+      "job": null,
+      "tools": {},
+      "materials": {
+        "ferro": 242,
+        "madeira": 233,
+        "couro": 234,
+        "cristal": 49
+      },
+      "challenge": {
+        "expiresAt": 1780196399999,
+        "tasks": [
+          {
+            "type": "crimeSuccess",
+            "target": 7,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 5,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 3,
+            "progress": 0
+          }
+        ],
+        "reward": 562,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1780282799999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 28,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 18,
+            "progress": 1
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 16,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 27,
+            "progress": 1
+          }
+        ],
+        "reward": 4087,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1780282799999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 99,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 88,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 69,
+            "progress": 1
+          },
+          {
+            "type": "explore",
+            "target": 92,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 85,
+            "progress": 0
+          }
+        ],
+        "reward": 17888,
+        "claimed": false
+      },
+      "level": 35,
+      "exp": 943096,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 625,
+      "hp": 100,
+      "maxHp": 165,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 34,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 80,
+      "defenseBonus": 83,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 1
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 1
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 0
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 1
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Tigre",
+          "emoji": "🐯",
+          "type": "tigre",
+          "hp": 1,
+          "maxHp": 110,
+          "attack": 18,
+          "defense": 11,
+          "speed": 16,
+          "element": "normal",
+          "level": 1,
+          "exp": 0,
+          "evolutions": 0,
+          "hunger": 0,
+          "mood": 0,
+          "wins": 0,
+          "losses": 4,
+          "equipment": {},
+          "lastUpdate": 1780405735559,
+          "lastTrain": 0,
+          "cost": 7000
+        }
+      ],
+      "lastPetBattle": 0,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 10,
+      "battlesLost": 0,
+      "lotteryTickets": 0,
+      "createdAt": 1780184142004,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "stats": {
+        "totalWork": 1,
+        "workCount": 1,
+        "totalFish": 1,
+        "fishCount": 1
+      },
+      "premiumItems": {
+        "multiplicador_xp": 1
+      },
+      "ingredients": {
+        "carne": 2,
+        "peixe": 3
+      },
+      "streak": {
+        "count": 1,
+        "lastClaim": 1780184152788,
+        "record": 1
+      },
+      "lastGinasio": 1780334825597,
+      "attack": 63,
+      "equipment": {
+        "weapon": "espada_diamante",
+        "armor": "armadura_ferro",
+        "helmet": "elmo_aco",
+        "boots": "botas_aco",
+        "shield": "escudo_ferro",
+        "accessory": "luvas_aco"
+      },
+      "weaponData": {
+        "espada_diamante": {
+          "id": "espada_diamante",
+          "name": "Espada de Diamante",
+          "emoji": "⚔️",
+          "attack": 70,
+          "enchant": 8
+        }
+      },
+      "xpMultiplier": 2,
+      "lastArena": 1780334834524,
+      "lastDungeon": 1780334841191
+    },
+    "20285801652318@lid": {
+      "wallet": 887193,
+      "bank": 1480000,
+      "cooldowns": {
+        "work": 1782721600832,
+        "daily": 1782773307596,
+        "rob": 1780352320888,
+        "cook": 1782720878865,
+        "explore": 1782155217769,
+        "fish": 1782155030933,
+        "hunt": 1782155634249,
+        "crime": 1780870849726
+      },
+      "inventory": {
+        "vault": 294,
+        "pet_ring": 1,
+        "pet_armor": 0,
+        "dragonslayer": 0,
+        "battle_potion": 0,
+        "armadura_aco": 0,
+        "espada_diamante": 0,
+        "escudo_ferro": 0,
+        "elmo_aco": 0,
+        "botas_aco": 0,
+        "anel_ouro": 0,
+        "evolution_stone": 0,
+        "astralion_soul": 0
+      },
+      "items": {},
+      "job": "gerente",
+      "tools": {},
+      "materials": {
+        "madeira": 28,
+        "cristal": 2,
+        "corda": 6,
+        "linha": 18,
+        "couro": 7
+      },
+      "challenge": {
+        "expiresAt": 1782788399999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 3,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 5,
+            "progress": 1
+          },
+          {
+            "type": "explore",
+            "target": 7,
+            "progress": 0
+          }
+        ],
+        "reward": 383,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1783306799999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 24,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 15,
+            "progress": 0
+          },
+          {
+            "type": "mine",
+            "target": 25,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 17,
+            "progress": 1
+          }
+        ],
+        "reward": 3969,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 95,
+            "progress": 7
+          },
+          {
+            "type": "work",
+            "target": 71,
+            "progress": 31
+          },
+          {
+            "type": "explore",
+            "target": 62,
+            "progress": 20
+          },
+          {
+            "type": "mine",
+            "target": 97,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 81,
+            "progress": 0
+          }
+        ],
+        "reward": 16373,
+        "claimed": false
+      },
+      "level": 26,
+      "exp": 2149855,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": {
+        "type": "mansao",
+        "decorations": [],
+        "lastCollect": 1782686940541
+      },
+      "family": {
+        "spouse": null,
+        "children": [],
+        "parents": [
+          "59258116780158@lid",
+          "212781672431750@lid"
+        ],
+        "siblings": []
+      },
+      "power": 532,
+      "hp": 100,
+      "maxHp": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 47,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 42,
+      "defenseBonus": 93,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 36
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 12
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 24
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 8
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Dragão de Fogo",
+          "emoji": "🐲🔥",
+          "type": "dragao",
+          "hp": 441,
+          "maxHp": 581,
+          "attack": 123,
+          "defense": 65,
+          "speed": 17,
+          "element": "fire",
+          "level": 25,
+          "exp": 2320,
+          "evolutions": 1,
+          "hunger": 22,
+          "mood": 86,
+          "wins": 41,
+          "losses": 15,
+          "equipment": {
+            "accessory": "astralion_soul",
+            "armor": "pet_armor",
+            "weapon": "dragonslayer",
+            "potion": "battle_potion"
+          },
+          "lastUpdate": 1782720704089,
+          "lastTrain": 1782720704092,
+          "cost": 15000
+        },
+        {
+          "name": "Fênix",
+          "emoji": "🔥",
+          "type": "fenix",
+          "hp": 91,
+          "maxHp": 188,
+          "attack": 38,
+          "defense": 19,
+          "speed": 20,
+          "element": "fire",
+          "level": 6,
+          "exp": 436,
+          "evolutions": 0,
+          "hunger": 80,
+          "mood": 30,
+          "wins": 2,
+          "losses": 1,
+          "equipment": {
+            "accessory": "astralion_soul"
+          },
+          "lastUpdate": 1782720728276,
+          "lastTrain": 1782720734225,
+          "cost": 10000,
+          "desc": "Imortal e místico"
+        }
+      ],
+      "lastPetBattle": 1780437790637,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 30,
+      "battlesLost": 3,
+      "lotteryTickets": 0,
+      "createdAt": 1780184498322,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "stats": {
+        "totalWork": 36,
+        "workCount": 36,
+        "totalExplore": 24,
+        "exploreCount": 24,
+        "totalFish": 12,
+        "fishCount": 12,
+        "bossesDefeated": 3
+      },
+      "premiumItems": {},
+      "streak": {
+        "current": 0,
+        "best": 0,
+        "lastLogin": 0,
+        "rewards": [],
+        "count": 1,
+        "lastClaim": 1782686907596
+      },
+      "quests": {
+        "daily": [
+          {
+            "id": "duel_3",
+            "name": "⚔️ Duelar 3 vezes",
+            "reward": 5000,
+            "exp": 200,
+            "progress": 1,
+            "goal": 3,
+            "claimed": false
+          },
+          {
+            "id": "cook_5",
+            "name": "👨‍🍳 Cozinhar 5 receitas",
+            "reward": 4000,
+            "exp": 180,
+            "progress": 1,
+            "goal": 5,
+            "claimed": false
+          },
+          {
+            "id": "dungeon_2",
+            "name": "🗺️ Completar 2 dungeons",
+            "reward": 8000,
+            "exp": 300,
+            "progress": 1,
+            "goal": 2,
+            "claimed": false
+          }
+        ],
+        "lastReset": 1782686942215
+      },
+      "lastDungeon": 1782686984131,
+      "attack": 88,
+      "lastGinasio": 1782720719952,
+      "farm": {
+        "plots": [],
+        "maxPlots": 4,
+        "lastExpansion": 0
+      },
+      "equipment": {
+        "weapon": "espada_diamante",
+        "armor": "armadura_aco",
+        "helmet": "elmo_aco",
+        "boots": "botas_aco",
+        "shield": "escudo_ferro",
+        "accessory": "anel_ouro"
+      },
+      "ingredients": {
+        "trigo": 12,
+        "alface": 6,
+        "tomate": 16,
+        "peixe": 31,
+        "carne": 14,
+        "arroz": 14
+      },
+      "cookedFood": {
+        "pao": 0,
+        "salada": 3,
+        "macarrao": 0,
+        "sushi": 0
+      },
+      "energy": 365,
+      "lastDuel": 1782687002325,
+      "lastColiseu": 1782720751667,
+      "lastArena": 1780270852859,
+      "achievements": {},
+      "investments": {},
+      "lastBoss": 1782229945278,
+      "abismo": {
+        "level": 7,
+        "record": 6,
+        "cooldownUntil": 1782230497168
+      },
+      "lastCastelo": 1781123335205
+    },
+    "212781672431750@lid": {
+      "wallet": 24221,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1780185681896,
+        "hunt": 1780948452999,
+        "fish": 1780185509579,
+        "explore": 1780948030374
+      },
+      "inventory": {
+        "espada_diamante": 1,
+        "arco_reforcado": 0,
+        "escudo_ferro": 1,
+        "botas_aco": 0,
+        "amuleto_protecao": 0,
+        "luvas_aco": 1,
+        "armadura_aco": 0,
+        "elmo_aco": 0
+      },
+      "items": {},
+      "job": "gerente",
+      "tools": {},
+      "materials": {
+        "madeira": 2,
+        "linha": 1,
+        "corda": 1
+      },
+      "challenge": {
+        "expiresAt": 1780973999999,
+        "tasks": [
+          {
+            "type": "crimeSuccess",
+            "target": 5,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 6,
+            "progress": 1
+          },
+          {
+            "type": "fish",
+            "target": 3,
+            "progress": 0
+          }
+        ],
+        "reward": 313,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1781492399999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 25,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 18,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 16,
+            "progress": 1
+          },
+          {
+            "type": "work",
+            "target": 28,
+            "progress": 0
+          }
+        ],
+        "reward": 3018,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 88,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 63,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 88,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 84,
+            "progress": 1
+          },
+          {
+            "type": "work",
+            "target": 89,
+            "progress": 0
+          }
+        ],
+        "reward": 16855,
+        "claimed": false
+      },
+      "level": 11,
+      "exp": 3089,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": {
+        "spouse": null,
+        "children": [
+          "2182497730629@lid",
+          "99037667717232@lid",
+          "20285801652318@lid"
+        ],
+        "parents": [],
+        "siblings": []
+      },
+      "power": 285,
+      "hp": 100,
+      "maxHp": 137,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 25,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 20,
+      "defenseBonus": 100,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 1
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 1
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 2
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 2
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Mascote Raro",
+          "emoji": "🦄",
+          "type": "mascote_raro",
+          "hp": 229,
+          "maxHp": 229,
+          "attack": 45,
+          "defense": 33,
+          "speed": 25,
+          "element": "arcane",
+          "level": 3,
+          "exp": 270,
+          "evolutions": 0,
+          "hunger": 100,
+          "mood": 30,
+          "wins": 2,
+          "losses": 7,
+          "equipment": {},
+          "lastUpdate": 1780947201220,
+          "lastTrain": 1780947162682,
+          "cost": 5000,
+          "premium": true,
+          "desc": "Mascote especial que dá bônus"
+        }
+      ],
+      "lastPetBattle": 1780947181589,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 6,
+      "battlesLost": 8,
+      "lotteryTickets": 0,
+      "createdAt": 1780184779576,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "premiumItems": {
+        "mascote_raro": 1
+      },
+      "stats": {
+        "totalWork": 1,
+        "workCount": 1,
+        "totalFish": 1,
+        "fishCount": 1,
+        "totalExplore": 2,
+        "exploreCount": 2
+      },
+      "ingredients": {
+        "carne": 3,
+        "peixe": 2
+      },
+      "lastDungeon": 1780947214984,
+      "attack": 40,
+      "lastGinasio": 1780316343680,
+      "equipment": {
+        "weapon": "arco_reforcado",
+        "armor": "armadura_aco",
+        "helmet": "elmo_aco",
+        "boots": "botas_aco",
+        "shield": "escudo_ferro",
+        "accessory": "amuleto_protecao"
+      },
+      "lastArena": 1780947208792,
+      "lastColiseu": 1780947194927,
+      "investments": {
+        "agro": 763,
+        "dolar": 503376
+      },
+      "investmentAvgPrice": {
+        "agro": 1845.5,
+        "dolar": 5.962
+      },
+      "abismo": {
+        "level": 2,
+        "record": 1,
+        "cooldownUntil": 1780949398627
+      }
+    },
+    "190705825792072@lid": {
+      "wallet": 68169,
+      "bank": 0,
+      "cooldowns": {
+        "hunt": 1780186220766,
+        "fish": 1780185623905,
+        "explore": 1780185806245,
+        "work": 1780185808722
+      },
+      "inventory": {},
+      "items": {},
+      "job": "gerente",
+      "tools": {},
+      "materials": {
+        "couro": 2,
+        "madeira": 2
+      },
+      "challenge": {
+        "expiresAt": 1780196399999,
+        "tasks": [
+          {
+            "type": "crimeSuccess",
+            "target": 5,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 5,
+            "progress": 1
+          },
+          {
+            "type": "fish",
+            "target": 5,
+            "progress": 1
+          }
+        ],
+        "reward": 357,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1780282799999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 27,
+            "progress": 1
+          },
+          {
+            "type": "explore",
+            "target": 29,
+            "progress": 1
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 24,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 19,
+            "progress": 1
+          }
+        ],
+        "reward": 3627,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1780282799999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 67,
+            "progress": 1
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 68,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 86,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 98,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 66,
+            "progress": 1
+          }
+        ],
+        "reward": 15753,
+        "claimed": false
+      },
+      "level": 8,
+      "exp": 1168,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 220,
+      "hp": 100,
+      "maxHp": 184,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 20,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 0,
+      "defenseBonus": 0,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 1
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 1
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 1
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 1
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Lobo",
+          "emoji": "🐺",
+          "type": "lobo",
+          "hp": 100,
+          "maxHp": 100,
+          "attack": 15,
+          "defense": 10,
+          "speed": 18,
+          "element": "normal",
+          "level": 1,
+          "exp": 0,
+          "evolutions": 0,
+          "hunger": 100,
+          "mood": 100,
+          "wins": 0,
+          "losses": 0,
+          "equipment": {},
+          "lastUpdate": 1780185408228,
+          "lastTrain": 0,
+          "cost": 5000
+        }
+      ],
+      "lastPetBattle": 0,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 0,
+      "battlesLost": 0,
+      "lotteryTickets": 0,
+      "createdAt": 1780184889884,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "lastDungeon": 1780184889884,
+      "attack": 30,
+      "premiumItems": {},
+      "ingredients": {
+        "carne": 1,
+        "peixe": 2
+      },
+      "stats": {
+        "totalFish": 1,
+        "fishCount": 1,
+        "totalExplore": 1,
+        "exploreCount": 1,
+        "totalWork": 1,
+        "workCount": 1
+      }
+    },
+    "99037667717232@lid": {
+      "wallet": 19050,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1781709996884,
+        "fish": 1780324341979,
+        "explore": 1780324518523
+      },
+      "inventory": {
+        "espada_diamante": 0,
+        "armadura_aco": 0,
+        "elmo_aco": 0,
+        "botas_aco": 0,
+        "escudo_ferro": 0,
+        "amuleto_protecao": 0,
+        "pet_ring": 0,
+        "pet_sword": 1,
+        "pet_armor": 0,
+        "pet_shield": 0,
+        "dragonslayer": 0,
+        "vault": 1
+      },
+      "items": {},
+      "job": "gerente",
+      "tools": {},
+      "materials": {
+        "madeira": 7,
+        "linha": 4
+      },
+      "challenge": {
+        "expiresAt": 1781751599999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 5,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 4,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 6,
+            "progress": 0
+          }
+        ],
+        "reward": 308,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1782097199999,
+        "tasks": [
+          {
+            "type": "work",
+            "target": 20,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 16,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 28,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 19,
+            "progress": 0
+          }
+        ],
+        "reward": 4007,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "fish",
+            "target": 77,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 69,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 94,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 100,
+            "progress": 2
+          },
+          {
+            "type": "work",
+            "target": 100,
+            "progress": 3
+          }
+        ],
+        "reward": 17874,
+        "claimed": false
+      },
+      "level": 21,
+      "exp": 10611,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": {
+        "spouse": null,
+        "children": [],
+        "parents": [
+          "59258116780158@lid",
+          "212781672431750@lid"
+        ],
+        "siblings": []
+      },
+      "power": 445,
+      "hp": 100,
+      "maxHp": 120,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 40,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 30,
+      "defenseBonus": 100,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 5
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 2
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 3
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 0
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Dragão",
+          "emoji": "🐉",
+          "type": "dragao",
+          "hp": 280,
+          "maxHp": 280,
+          "attack": 55,
+          "defense": 28,
+          "speed": 12,
+          "element": "fire",
+          "level": 10,
+          "exp": 433,
+          "evolutions": 0,
+          "hunger": 100,
+          "mood": 52,
+          "wins": 16,
+          "losses": 13,
+          "equipment": {
+            "accessory": "pet_ring",
+            "weapon": "dragonslayer",
+            "armor": "pet_armor",
+            "shield": "pet_shield"
+          },
+          "lastUpdate": 1780511094507,
+          "lastTrain": 1780511090684,
+          "cost": 15000
+        }
+      ],
+      "lastPetBattle": 1780511088506,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 27,
+      "battlesLost": 3,
+      "lotteryTickets": 0,
+      "createdAt": 1780188887161,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "lastDuel": 1780192446112,
+      "premiumItems": {},
+      "stats": {
+        "totalWork": 5,
+        "workCount": 5,
+        "totalFish": 2,
+        "fishCount": 2,
+        "totalExplore": 3,
+        "exploreCount": 3
+      },
+      "ingredients": {
+        "peixe": 4
+      },
+      "lastGinasio": 1780511071604,
+      "attack": 72,
+      "lastDungeon": 1780504666944,
+      "equipment": {
+        "weapon": "espada_diamante",
+        "armor": "armadura_aco",
+        "helmet": "elmo_aco",
+        "boots": "botas_aco",
+        "shield": "escudo_ferro",
+        "accessory": "amuleto_protecao"
+      },
+      "lastColiseu": 1780511078375,
+      "lastArena": 1780504671967,
+      "investments": {
+        "dolar": 4330
+      },
+      "investmentAvgPrice": {
+        "dolar": 5.777718244803695
+      }
+    },
+    "129222832083021@lid": {
+      "wallet": 717,
+      "bank": 0,
+      "cooldowns": {
+        "hunt": 1780756258797,
+        "fish": 1780755663604,
+        "work": 1780755814864,
+        "daily": 1780841347193,
+        "explore": 1780755840961
+      },
+      "inventory": {},
+      "items": {},
+      "job": "gerente",
+      "tools": {},
+      "materials": {
+        "couro": 3,
+        "madeira": 1,
+        "linha": 1
+      },
+      "challenge": {
+        "expiresAt": 1780801199999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 5,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 4,
+            "progress": 1
+          },
+          {
+            "type": "fish",
+            "target": 6,
+            "progress": 1
+          }
+        ],
+        "reward": 386,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1780887599999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 17,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 29,
+            "progress": 1
+          },
+          {
+            "type": "work",
+            "target": 28,
+            "progress": 1
+          },
+          {
+            "type": "hunt",
+            "target": 22,
+            "progress": 1
+          }
+        ],
+        "reward": 4748,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "crimeSuccess",
+            "target": 97,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 87,
+            "progress": 1
+          },
+          {
+            "type": "explore",
+            "target": 89,
+            "progress": 1
+          },
+          {
+            "type": "fish",
+            "target": 62,
+            "progress": 1
+          },
+          {
+            "type": "work",
+            "target": 92,
+            "progress": 1
+          }
+        ],
+        "reward": 17263,
+        "claimed": false
+      },
+      "level": 2,
+      "exp": 10,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 130,
+      "hp": 100,
+      "maxHp": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 11,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 0,
+      "defenseBonus": 0,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 2
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 2
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 1
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 2
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [],
+      "lastPetBattle": 0,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 0,
+      "battlesLost": 19,
+      "lotteryTickets": 0,
+      "createdAt": 1780208676578,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "ingredients": {
+        "carne": 3,
+        "peixe": 6
+      },
+      "premiumItems": {},
+      "stats": {
+        "totalFish": 2,
+        "fishCount": 2,
+        "totalWork": 2,
+        "workCount": 2,
+        "totalExplore": 1,
+        "exploreCount": 1
+      },
+      "streak": {
+        "count": 1,
+        "lastClaim": 1780754947193,
+        "record": 1
+      },
+      "attack": 13
+    },
+    "59258116780158@lid": {
+      "wallet": 677838,
+      "bank": 6316,
+      "cooldowns": {
+        "explore": 1780287176365,
+        "work": 1780287141169,
+        "hunt": 1780287578991,
+        "fish": 1780286991642,
+        "daily": 1780365398935
+      },
+      "inventory": {
+        "espada_diamante": 2,
+        "armadura_aco": 1,
+        "escudo_ferro": 0,
+        "elmo_aco": 0,
+        "botas_aco": 0,
+        "anel_ouro": 1,
+        "amuleto_protecao": 0,
+        "luvas_aco": 1,
+        "arco_reforcado": 0,
+        "battle_potion": 1,
+        "vault": 30
+      },
+      "items": {},
+      "job": null,
+      "tools": {
+        "pickaxe": {
+          "tier": "diamante",
+          "dur": 150,
+          "max": 150,
+          "key": "pickaxe_diamante"
+        }
+      },
+      "materials": {
+        "linha": 1,
+        "couro": 3,
+        "madeira": 1,
+        "cristal": 1
+      },
+      "challenge": {
+        "expiresAt": 1780887599999,
+        "tasks": [
+          {
+            "type": "fish",
+            "target": 7,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 3,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 4,
+            "progress": 0
+          }
+        ],
+        "reward": 349,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1780887599999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 27,
+            "progress": 1
+          },
+          {
+            "type": "fish",
+            "target": 23,
+            "progress": 1
+          },
+          {
+            "type": "work",
+            "target": 30,
+            "progress": 1
+          },
+          {
+            "type": "hunt",
+            "target": 19,
+            "progress": 1
+          }
+        ],
+        "reward": 4110,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "explore",
+            "target": 60,
+            "progress": 1
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 91,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 66,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 71,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 79,
+            "progress": 1
+          }
+        ],
+        "reward": 16416,
+        "claimed": false
+      },
+      "level": 25,
+      "exp": 369246,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": {
+        "spouse": null,
+        "children": [
+          "2182497730629@lid",
+          "99037667717232@lid",
+          "20285801652318@lid"
+        ],
+        "parents": [],
+        "siblings": []
+      },
+      "power": 495,
+      "hp": 100,
+      "maxHp": 167,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 49,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 20,
+      "defenseBonus": 100,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 4
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 3
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 3
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 4
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "Lobo",
+          "emoji": "🐺",
+          "type": "lobo",
+          "hp": 1,
+          "maxHp": 100,
+          "attack": 15,
+          "defense": 10,
+          "speed": 18,
+          "element": "normal",
+          "level": 1,
+          "exp": 59,
+          "evolutions": 0,
+          "hunger": 35,
+          "mood": 8,
+          "wins": 0,
+          "losses": 10,
+          "equipment": {},
+          "lastUpdate": 1780442463861,
+          "lastTrain": 1780403477626,
+          "cost": 5000
+        }
+      ],
+      "lastPetBattle": 1780403502815,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 51,
+      "battlesLost": 2,
+      "lotteryTickets": 0,
+      "createdAt": 1780263707755,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "lastGinasio": 1780927899923,
+      "attack": 76,
+      "premiumItems": {},
+      "lastArena": 1780927922593,
+      "stats": {
+        "totalExplore": 3,
+        "exploreCount": 3,
+        "totalWork": 4,
+        "workCount": 4,
+        "totalFish": 3,
+        "fishCount": 3,
+        "bossesDefeated": 2
+      },
+      "ingredients": {
+        "carne": 5,
+        "peixe": 11
+      },
+      "lastDungeon": 1780927914559,
+      "streak": {
+        "count": 1,
+        "lastClaim": 1780278998935,
+        "record": 1
+      },
+      "farm": {
+        "plots": [
+          {
+            "seed": "arroz",
+            "plantedAt": 1780279078543,
+            "readyAt": 1780279558543
+          },
+          {
+            "seed": "arroz",
+            "plantedAt": 1780279081126,
+            "readyAt": 1780279561126
+          },
+          {
+            "seed": "arroz",
+            "plantedAt": 1780279084165,
+            "readyAt": 1780279564165
+          },
+          {
+            "seed": "arroz",
+            "plantedAt": 1780279088986,
+            "readyAt": 1780279568986
+          }
+        ],
+        "maxPlots": 4,
+        "lastExpansion": 0
+      },
+      "equipment": {
+        "weapon": "arco_reforcado",
+        "armor": "armadura_aco",
+        "helmet": "elmo_aco",
+        "boots": "botas_aco",
+        "shield": "escudo_ferro",
+        "accessory": "amuleto_protecao"
+      },
+      "lastColiseu": 1780442463861,
+      "abismo": {
+        "level": 6,
+        "record": 5,
+        "cooldownUntil": 1780928508219
+      },
+      "lastBoss": 1780862150003
+    },
+    "99227384463570@lid": {
+      "wallet": 37341,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1781061715136
+      },
+      "inventory": {},
+      "items": {},
+      "job": null,
+      "tools": {},
+      "materials": {},
+      "challenge": {
+        "expiresAt": 1781146799999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 6,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 6,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 5,
+            "progress": 0
+          }
+        ],
+        "reward": 473,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1781492399999,
+        "tasks": [
+          {
+            "type": "fish",
+            "target": 22,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 29,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 18,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 21,
+            "progress": 0
+          }
+        ],
+        "reward": 4415,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "work",
+            "target": 72,
+            "progress": 1
+          },
+          {
+            "type": "mine",
+            "target": 92,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 77,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 100,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 76,
+            "progress": 0
+          }
+        ],
+        "reward": 15992,
+        "claimed": false
+      },
+      "level": 8,
+      "exp": 669,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 220,
+      "hp": 100,
+      "maxHp": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 22,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 0,
+      "defenseBonus": 0,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 1
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 0
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 0
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 0
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [
+        {
+          "name": "mini Юки",
+          "emoji": "🐉",
+          "type": "dragao",
+          "hp": 216,
+          "maxHp": 216,
+          "attack": 41,
+          "defense": 21,
+          "speed": 12,
+          "element": "fire",
+          "level": 6,
+          "exp": 72,
+          "evolutions": 0,
+          "hunger": 55,
+          "mood": 88,
+          "wins": 3,
+          "losses": 0,
+          "equipment": {},
+          "lastUpdate": 1781121761224,
+          "lastTrain": 1781098760528,
+          "cost": 15000,
+          "desc": "Poderoso e raro"
+        }
+      ],
+      "lastPetBattle": 0,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 3,
+      "battlesLost": 5,
+      "lotteryTickets": 0,
+      "createdAt": 1780314092123,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "lastGinasio": 1781098678241,
+      "premiumItems": {},
+      "stats": {
+        "totalWork": 1,
+        "workCount": 1
+      },
+      "lastDungeon": 1781098657526,
+      "attack": 30,
+      "lastArena": 1781098664779,
+      "abismo": {
+        "level": 2,
+        "record": 1,
+        "cooldownUntil": 1781099268669
+      },
+      "lastColiseu": 1781121761224
+    },
+    "277205980573822@lid": {
+      "wallet": 313,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1780337450234,
+        "hunt": 1780337891119
+      },
+      "inventory": {},
+      "items": {},
+      "job": null,
+      "tools": {},
+      "materials": {},
+      "challenge": {
+        "expiresAt": 1780369199999,
+        "tasks": [
+          {
+            "type": "crimeSuccess",
+            "target": 7,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 6,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 5,
+            "progress": 1
+          }
+        ],
+        "reward": 438,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1780887599999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 19,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 16,
+            "progress": 1
+          },
+          {
+            "type": "fish",
+            "target": 17,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 17,
+            "progress": 1
+          }
+        ],
+        "reward": 4770,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "fish",
+            "target": 90,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 91,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 64,
+            "progress": 1
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 86,
+            "progress": 0
+          },
+          {
+            "type": "mine",
+            "target": 79,
+            "progress": 0
+          }
+        ],
+        "reward": 18490,
+        "claimed": false
+      },
+      "level": 1,
+      "exp": 0,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 10,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 0,
+      "defenseBonus": 0,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 1
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 0
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 0
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 1
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [],
+      "lastPetBattle": 0,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 0,
+      "battlesLost": 0,
+      "lotteryTickets": 0,
+      "createdAt": 1780336550234,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "stats": {
+        "totalWork": 1,
+        "workCount": 1
+      },
+      "premiumItems": {},
+      "ingredients": {
+        "carne": 2
+      }
+    },
+    "171378187743248@lid": {
+      "wallet": 515,
+      "bank": 0,
+      "cooldowns": {
+        "work": 1780420786626
+      },
+      "inventory": {},
+      "items": {},
+      "job": null,
+      "tools": {},
+      "materials": {},
+      "challenge": {
+        "expiresAt": 1780455599999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 4,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 7,
+            "progress": 2
+          },
+          {
+            "type": "fish",
+            "target": 7,
+            "progress": 0
+          }
+        ],
+        "reward": 343,
+        "claimed": false
+      },
+      "weeklyChallenge": {
+        "expiresAt": 1780887599999,
+        "tasks": [
+          {
+            "type": "fish",
+            "target": 28,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 30,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 20,
+            "progress": 0
+          },
+          {
+            "type": "hunt",
+            "target": 17,
+            "progress": 0
+          }
+        ],
+        "reward": 4372,
+        "claimed": false
+      },
+      "monthlyChallenge": {
+        "expiresAt": 1782874799999,
+        "tasks": [
+          {
+            "type": "hunt",
+            "target": 65,
+            "progress": 0
+          },
+          {
+            "type": "explore",
+            "target": 82,
+            "progress": 0
+          },
+          {
+            "type": "fish",
+            "target": 88,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 64,
+            "progress": 2
+          },
+          {
+            "type": "mine",
+            "target": 83,
+            "progress": 0
+          }
+        ],
+        "reward": 16944,
+        "claimed": false
+      },
+      "level": 1,
+      "exp": 0,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 10,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 0,
+      "defenseBonus": 0,
+      "skills": {
+        "mining": {
+          "level": 1,
+          "xp": 0
+        },
+        "working": {
+          "level": 1,
+          "xp": 2
+        },
+        "fishing": {
+          "level": 1,
+          "xp": 0
+        },
+        "exploring": {
+          "level": 1,
+          "xp": 0
+        },
+        "hunting": {
+          "level": 1,
+          "xp": 0
+        },
+        "forging": {
+          "level": 1,
+          "xp": 0
+        },
+        "crime": {
+          "level": 1,
+          "xp": 0
+        }
+      },
+      "properties": {},
+      "pets": [],
+      "lastPetBattle": 0,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 0,
+      "battlesLost": 0,
+      "lotteryTickets": 0,
+      "createdAt": 1780413212352,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "stats": {
+        "totalWork": 2,
+        "workCount": 2
+      },
+      "premiumItems": {}
+    },
+    "158682532856021@lid": {
+      "wallet": 117,
+      "bank": 0,
+      "cooldowns": {
+        "rob": 1782718052571
+      },
+      "inventory": {},
+      "items": {},
+      "job": null,
+      "tools": {},
+      "materials": {},
+      "challenge": {
+        "expiresAt": 1782788399999,
+        "tasks": [
+          {
+            "type": "mine",
+            "target": 3,
+            "progress": 0
+          },
+          {
+            "type": "crimeSuccess",
+            "target": 5,
+            "progress": 0
+          },
+          {
+            "type": "work",
+            "target": 5,
+            "progress": 0
+          }
+        ],
+        "reward": 452,
+        "claimed": false
+      },
+      "weeklyChallenge": null,
+      "monthlyChallenge": null,
+      "level": 1,
+      "exp": 0,
+      "prestige": 0,
+      "classe": null,
+      "clan": null,
+      "house": null,
+      "family": null,
+      "power": 100,
+      "hp": 100,
+      "maxHp": 100,
+      "mana": 50,
+      "maxMana": 50,
+      "stamina": 100,
+      "maxStamina": 100,
+      "strength": 10,
+      "defense": 10,
+      "agility": 10,
+      "intelligence": 10,
+      "luck": 10,
+      "attackBonus": 0,
+      "defenseBonus": 0,
+      "skills": {},
+      "properties": {},
+      "pets": [],
+      "lastPetBattle": 0,
+      "totalWork": 0,
+      "totalMine": 0,
+      "totalFish": 0,
+      "totalHunt": 0,
+      "totalExplore": 0,
+      "totalCrime": 0,
+      "battlesWon": 0,
+      "battlesLost": 0,
+      "lotteryTickets": 0,
+      "createdAt": 1782717452571,
+      "lastDaily": 0,
+      "lastWeekly": 0,
+      "lastMonthly": 0,
+      "premiumItems": {}
+    }
+  },
+  "shop": {
+    "pickaxe_bronze": {
+      "name": "Picareta de Bronze",
+      "price": 500,
+      "type": "tool",
+      "toolType": "pickaxe",
+      "tier": "bronze",
+      "durability": 20,
+      "effect": {
+        "mineBonus": 0.1
+      }
+    },
+    "pickaxe_ferro": {
+      "name": "Picareta de Ferro",
+      "price": 1500,
+      "type": "tool",
+      "toolType": "pickaxe",
+      "tier": "ferro",
+      "durability": 60,
+      "effect": {
+        "mineBonus": 0.25
+      }
+    },
+    "pickaxe_diamante": {
+      "name": "Picareta de Diamante",
+      "price": 5000,
+      "type": "tool",
+      "toolType": "pickaxe",
+      "tier": "diamante",
+      "durability": 150,
+      "effect": {
+        "mineBonus": 0.5
+      }
+    },
+    "repairkit": {
+      "name": "Kit de Reparos",
+      "price": 350,
+      "type": "consumable",
+      "effect": {
+        "repair": 40
+      }
+    },
+    "vault": {
+      "name": "Cofre",
+      "price": 1000,
+      "type": "upgrade",
+      "effect": {
+        "bankCapacity": 5000
+      }
+    },
+    "lucky": {
+      "name": "Amuleto da Sorte",
+      "price": 1500,
+      "type": "upgrade",
+      "effect": {
+        "workBonus": 0.2
+      }
+    },
+    "rod": {
+      "name": "Vara de Pesca",
+      "price": 400,
+      "type": "tool",
+      "effect": {
+        "fishBonus": 0.2
+      }
+    },
+    "lamp": {
+      "name": "Lanterna",
+      "price": 600,
+      "type": "tool",
+      "effect": {
+        "exploreBonus": 0.2
+      }
+    },
+    "bow": {
+      "name": "Arco de Caça",
+      "price": 800,
+      "type": "tool",
+      "effect": {
+        "huntBonus": 0.25
+      }
+    },
+    "forge": {
+      "name": "Kit de Forja",
+      "price": 1200,
+      "type": "tool",
+      "effect": {
+        "forgeBonus": 0.25
+      }
+    },
+    "espada_ferro": {
+      "name": "Espada de Ferro",
+      "price": 800,
+      "type": "equipment",
+      "slot": "weapon",
+      "attackBonus": 10,
+      "durability": 50
+    },
+    "espada_aco": {
+      "name": "Espada de Aço",
+      "price": 1500,
+      "type": "equipment",
+      "slot": "weapon",
+      "attackBonus": 18,
+      "durability": 80
+    },
+    "espada_diamante": {
+      "name": "Espada de Diamante",
+      "price": 3000,
+      "type": "equipment",
+      "slot": "weapon",
+      "attackBonus": 30,
+      "durability": 120
+    },
+    "arco_basico": {
+      "name": "Arco Básico",
+      "price": 600,
+      "type": "equipment",
+      "slot": "weapon",
+      "attackBonus": 8,
+      "durability": 40
+    },
+    "arco_reforcado": {
+      "name": "Arco Reforçado",
+      "price": 1800,
+      "type": "equipment",
+      "slot": "weapon",
+      "attackBonus": 20,
+      "durability": 70
+    },
+    "armadura_couro": {
+      "name": "Armadura de Couro",
+      "price": 900,
+      "type": "equipment",
+      "slot": "armor",
+      "defenseBonus": 8,
+      "durability": 60
+    },
+    "armadura_ferro": {
+      "name": "Armadura de Ferro",
+      "price": 2400,
+      "type": "equipment",
+      "slot": "armor",
+      "defenseBonus": 20,
+      "durability": 100
+    },
+    "armadura_aco": {
+      "name": "Armadura de Aço",
+      "price": 3600,
+      "type": "equipment",
+      "slot": "armor",
+      "defenseBonus": 32,
+      "durability": 140
+    },
+    "escudo_madeira": {
+      "name": "Escudo de Madeira",
+      "price": 450,
+      "type": "equipment",
+      "slot": "shield",
+      "defenseBonus": 5,
+      "durability": 30
+    },
+    "escudo_ferro": {
+      "name": "Escudo de Ferro",
+      "price": 1350,
+      "type": "equipment",
+      "slot": "shield",
+      "defenseBonus": 15,
+      "durability": 60
+    },
+    "elmo_couro": {
+      "name": "Elmo de Couro",
+      "price": 600,
+      "type": "equipment",
+      "slot": "helmet",
+      "defenseBonus": 4,
+      "durability": 40
+    },
+    "elmo_ferro": {
+      "name": "Elmo de Ferro",
+      "price": 1200,
+      "type": "equipment",
+      "slot": "helmet",
+      "defenseBonus": 12,
+      "durability": 70
+    },
+    "elmo_aco": {
+      "name": "Elmo de Aço",
+      "price": 2100,
+      "type": "equipment",
+      "slot": "helmet",
+      "defenseBonus": 20,
+      "durability": 100
+    },
+    "botas_couro": {
+      "name": "Botas de Couro",
+      "price": 750,
+      "type": "equipment",
+      "slot": "boots",
+      "defenseBonus": 3,
+      "durability": 45
+    },
+    "botas_ferro": {
+      "name": "Botas de Ferro",
+      "price": 1500,
+      "type": "equipment",
+      "slot": "boots",
+      "defenseBonus": 10,
+      "durability": 80
+    },
+    "botas_aco": {
+      "name": "Botas de Aço",
+      "price": 2700,
+      "type": "equipment",
+      "slot": "boots",
+      "defenseBonus": 18,
+      "durability": 120
+    },
+    "anel_ferro": {
+      "name": "Anel de Ferro",
+      "price": 1050,
+      "type": "equipment",
+      "slot": "accessory",
+      "attackBonus": 5,
+      "defenseBonus": 3,
+      "durability": 50
+    },
+    "anel_ouro": {
+      "name": "Anel de Ouro",
+      "price": 2400,
+      "type": "equipment",
+      "slot": "accessory",
+      "attackBonus": 12,
+      "defenseBonus": 8,
+      "durability": 80
+    },
+    "amuleto_protecao": {
+      "name": "Amuleto de Proteção",
+      "price": 3000,
+      "type": "equipment",
+      "slot": "accessory",
+      "defenseBonus": 15,
+      "hpBonus": 20,
+      "durability": 100
+    },
+    "luvas_ferro": {
+      "name": "Luvas de Ferro",
+      "price": 900,
+      "type": "equipment",
+      "slot": "accessory",
+      "attackBonus": 4,
+      "defenseBonus": 4,
+      "durability": 40
+    },
+    "luvas_aco": {
+      "name": "Luvas de Aço",
+      "price": 1800,
+      "type": "equipment",
+      "slot": "accessory",
+      "attackBonus": 10,
+      "defenseBonus": 10,
+      "durability": 70
+    },
+    "pet_sword": {
+      "name": "Espada para Pet",
+      "price": 1200,
+      "type": "pet_equipment",
+      "slot": "weapon",
+      "attackBonus": 15,
+      "durability": 30
+    },
+    "pet_armor": {
+      "name": "Armadura para Pet",
+      "price": 1500,
+      "type": "pet_equipment",
+      "slot": "armor",
+      "defenseBonus": 12,
+      "durability": 40
+    },
+    "pet_shield": {
+      "name": "Escudo para Pet",
+      "price": 1000,
+      "type": "pet_equipment",
+      "slot": "shield",
+      "defenseBonus": 8,
+      "durability": 50
+    },
+    "pet_ring": {
+      "name": "Anel do Pet",
+      "price": 700,
+      "type": "pet_equipment",
+      "slot": "accessory",
+      "attackBonus": 5,
+      "defenseBonus": 5,
+      "durability": 25
+    },
+    "dragonslayer": {
+      "name": "Mata-Dragões",
+      "price": 3000,
+      "type": "pet_equipment",
+      "slot": "weapon",
+      "attackBonus": 20,
+      "advantage": "dragao",
+      "durability": 40
+    },
+    "wolfbane": {
+      "name": "Maldiç ão Lobisomem",
+      "price": 2500,
+      "type": "pet_equipment",
+      "slot": "weapon",
+      "attackBonus": 18,
+      "advantage": "lobo",
+      "durability": 35
+    },
+    "phoenix_feather": {
+      "name": "Pena de Fênix",
+      "price": 2800,
+      "type": "pet_equipment",
+      "slot": "accessory",
+      "hpBonus": 30,
+      "advantage": "fenix",
+      "durability": 30
+    },
+    "tiger_talisman": {
+      "name": "Talismã do Tigre",
+      "price": 2200,
+      "type": "pet_equipment",
+      "slot": "accessory",
+      "attackBonus": 12,
+      "advantage": "tigre",
+      "durability": 25
+    },
+    "eagle_eye": {
+      "name": "Olho de Águia",
+      "price": 2400,
+      "type": "pet_equipment",
+      "slot": "accessory",
+      "critBonus": 15,
+      "advantage": "aguia",
+      "durability": 30
+    },
+    "mystic_collar": {
+      "name": "Coleira Mística",
+      "price": 3500,
+      "type": "pet_equipment",
+      "slot": "accessory",
+      "attackBonus": 10,
+      "defenseBonus": 10,
+      "hpBonus": 20,
+      "durability": 50
+    },
+    "battle_potion": {
+      "name": "Poção de Batalha",
+      "price": 500,
+      "type": "consumable",
+      "effect": {
+        "tempAttack": 10,
+        "duration": 3
+      }
+    },
+    "defense_potion": {
+      "name": "Poção de Defesa",
+      "price": 500,
+      "type": "consumable",
+      "effect": {
+        "tempDefense": 10,
+        "duration": 3
+      }
+    },
+    "evolution_stone": {
+      "name": "Pedra da Evolução",
+      "price": 10000,
+      "type": "consumable",
+      "effect": {
+        "evolve": true
+      }
+    },
+    "astralion_soul": {
+      "name": "Alma Astral",
+      "price": 50000,
+      "type": "pet_equipment",
+      "slot": "accessory",
+      "attackBonus": 35,
+      "defenseBonus": 25,
+      "speedBonus": 15,
+      "critBonus": 10,
+      "advantage": "astralion",
+      "durability": 60
+    },
+    "void_crystal": {
+      "name": "Cristal do Vazio",
+      "price": 40000,
+      "type": "pet_equipment",
+      "slot": "weapon",
+      "attackBonus": 50,
+      "defenseBonus": 10,
+      "durability": 45
+    },
+    "stellar_mantle": {
+      "name": "Manto Estelar",
+      "price": 45000,
+      "type": "pet_equipment",
+      "slot": "armor",
+      "defenseBonus": 40,
+      "speedBonus": 20,
+      "durability": 55
+    },
+    "espada_mithril": {
+      "name": "Espada de Mithril",
+      "price": 1000000,
+      "type": "equipment",
+      "slot": "weapon",
+      "attackBonus": 91,
+      "durability": 300,
+      "tier": "mithril",
+      "description": "Arma lendária. ATK brutal e compatível com encantamentos."
+    },
+    "escudo_mithril": {
+      "name": "Escudo de Mithril",
+      "price": 1000000,
+      "type": "equipment",
+      "slot": "shield",
+      "defenseBonus": 72,
+      "durability": 300,
+      "tier": "mithril",
+      "description": "Absorção lendária. Bloqueia dano como nenhum outro escudo."
+    },
+    "peitoral_mithril": {
+      "name": "Peitoral de Mithril",
+      "price": 1000000,
+      "type": "equipment",
+      "slot": "armor",
+      "defenseBonus": 59,
+      "hpBonus": 130,
+      "durability": 300,
+      "tier": "mithril",
+      "description": "Resistência máxima. Aumenta vida máxima e defesa juntos."
+    },
+    "acessorio_supremo": {
+      "name": "Acessório Supremo da Proteção",
+      "price": 1000000,
+      "type": "equipment",
+      "slot": "accessory",
+      "attackBonus": 33,
+      "defenseBonus": 33,
+      "hpBonus": 65,
+      "durability": 300,
+      "tier": "mithril",
+      "description": "Bônus balanceado em todos os atributos. Acessório definitivo."
+    },
+    "elmo_mithril": {
+      "name": "Elmo de Mithril",
+      "price": 1000000,
+      "type": "equipment",
+      "slot": "helmet",
+      "defenseBonus": 52,
+      "hpBonus": 91,
+      "durability": 300,
+      "tier": "mithril",
+      "description": "Proteção craniana lendária. DEF e HP máximos no slot de elmo."
+    },
+    "botas_mithril": {
+      "name": "Botas de Mithril",
+      "price": 1000000,
+      "type": "equipment",
+      "slot": "boots",
+      "defenseBonus": 39,
+      "attackBonus": 20,
+      "hpBonus": 52,
+      "durability": 300,
+      "tier": "mithril",
+      "description": "Velocidade e poder lendários. Bônus em ATK, DEF e HP."
+    },
+    "pedra_suprema": {
+      "name": "Pedra Suprema da Evolução",
+      "price": 5000000,
+      "type": "consumable",
+      "effect": {
+        "evolveSupreme": true
+      },
+      "description": "Item raro que permite evoluções além do nível 100. Multiplica os atributos do pet drasticamente."
+    }
+  },
+  "materialsPrices": {
+    "pedra": 2,
+    "ferro": 6,
+    "ouro": 12,
+    "diamante": 30,
+    "madeira": 1,
+    "corda": 3,
+    "couro": 4,
+    "linha": 2,
+    "carvao": 5,
+    "cristal": 25
+  },
+  "recipes": {
+    "pickaxe_bronze": {
+      "requires": {
+        "pedra": 10,
+        "ferro": 2
+      },
+      "gold": 100
+    },
+    "pickaxe_ferro": {
+      "requires": {
+        "ferro": 10,
+        "ouro": 2
+      },
+      "gold": 300
+    },
+    "pickaxe_diamante": {
+      "requires": {
+        "ouro": 10,
+        "diamante": 4
+      },
+      "gold": 1200
+    },
+    "espada_ferro": {
+      "requires": {
+        "ferro": 15,
+        "madeira": 5
+      },
+      "gold": 250
+    },
+    "espada_aco": {
+      "requires": {
+        "ferro": 25,
+        "carvao": 10
+      },
+      "gold": 500
+    },
+    "espada_diamante": {
+      "requires": {
+        "diamante": 8,
+        "ferro": 20
+      },
+      "gold": 1500
+    },
+    "arco_basico": {
+      "requires": {
+        "madeira": 10,
+        "corda": 3
+      },
+      "gold": 200
+    },
+    "arco_reforcado": {
+      "requires": {
+        "madeira": 15,
+        "ferro": 12
+      },
+      "gold": 600
+    },
+    "armadura_couro": {
+      "requires": {
+        "couro": 20,
+        "linha": 5
+      },
+      "gold": 300
+    },
+    "armadura_ferro": {
+      "requires": {
+        "ferro": 30,
+        "couro": 15
+      },
+      "gold": 800
+    },
+    "armadura_aco": {
+      "requires": {
+        "ferro": 40,
+        "carvao": 15
+      },
+      "gold": 1200
+    },
+    "escudo_madeira": {
+      "requires": {
+        "madeira": 15,
+        "ferro": 5
+      },
+      "gold": 150
+    },
+    "escudo_ferro": {
+      "requires": {
+        "ferro": 25,
+        "madeira": 10
+      },
+      "gold": 450
+    },
+    "elmo_couro": {
+      "requires": {
+        "couro": 10,
+        "linha": 3
+      },
+      "gold": 200
+    },
+    "elmo_ferro": {
+      "requires": {
+        "ferro": 15,
+        "couro": 8
+      },
+      "gold": 400
+    },
+    "elmo_aco": {
+      "requires": {
+        "ferro": 20,
+        "carvao": 8
+      },
+      "gold": 700
+    },
+    "botas_couro": {
+      "requires": {
+        "couro": 12,
+        "linha": 4
+      },
+      "gold": 250
+    },
+    "botas_ferro": {
+      "requires": {
+        "ferro": 18,
+        "couro": 10
+      },
+      "gold": 500
+    },
+    "botas_aco": {
+      "requires": {
+        "ferro": 25,
+        "carvao": 10
+      },
+      "gold": 900
+    },
+    "anel_ferro": {
+      "requires": {
+        "ferro": 8,
+        "ouro": 2
+      },
+      "gold": 350
+    },
+    "anel_ouro": {
+      "requires": {
+        "ouro": 12,
+        "diamante": 2
+      },
+      "gold": 800
+    },
+    "amuleto_protecao": {
+      "requires": {
+        "cristal": 5,
+        "ouro": 8
+      },
+      "gold": 1000
+    },
+    "luvas_ferro": {
+      "requires": {
+        "ferro": 10,
+        "couro": 5
+      },
+      "gold": 300
+    },
+    "luvas_aco": {
+      "requires": {
+        "ferro": 15,
+        "carvao": 6
+      },
+      "gold": 600
+    }
+  },
+  "jobCatalog": {
+    "estagiario": {
+      "name": "Estagiário",
+      "min": 80,
+      "max": 140
+    },
+    "designer": {
+      "name": "Designer",
+      "min": 150,
+      "max": 250
+    },
+    "programador": {
+      "name": "Programador",
+      "min": 200,
+      "max": 350
+    },
+    "gerente": {
+      "name": "Gerente",
+      "min": 260,
+      "max": 420
+    }
+  },
+  "market": [],
+  "marketCounter": 1,
+  "propertiesCatalog": {
+    "casa": {
+      "name": "Casa",
+      "price": 5000,
+      "upkeepPerDay": 50,
+      "incomeGoldPerDay": 80
+    },
+    "fazenda": {
+      "name": "Fazenda",
+      "price": 15000,
+      "upkeepPerDay": 150,
+      "incomeMaterialsPerDay": {
+        "pedra": 6,
+        "ferro": 1
+      }
+    },
+    "mina_privada": {
+      "name": "Mina Privada",
+      "price": 30000,
+      "upkeepPerDay": 400,
+      "incomeMaterialsPerDay": {
+        "pedra": 12,
+        "ferro": 3,
+        "ouro": 1
+      }
+    }
+  },
+  "clans": {
+    "clan_1": {
+      "id": "clan_1",
+      "name": "Bankai 🍁",
+      "leader": "88004618117369@lid",
+      "members": [
+        "88004618117369@lid",
+        "30396070780974@lid",
+        "248970764910787@lid"
+      ],
+      "pendingInvites": [],
+      "createdAt": 1778615676313
+    },
+    "clan_2": {
+      "id": "clan_2",
+      "name": "𝐃𝐞𝐚𝐝 𝐄𝐧𝐝 🧙🏻‍♂️",
+      "leader": "2182497730629@lid",
+      "members": [
+        "2182497730629@lid",
+        "129222832083021@lid",
+        "99820022808704@lid"
+      ],
+      "pendingInvites": [],
+      "createdAt": 1779906334165
+    }
+  },
+  "clanCounter": 3,
+  "lottery": {
+    "jackpot": 10000,
+    "lastDraw": 1778394288396,
+    "drawInterval": 86400000,
+    "ticketPrice": 100,
+    "winners": []
+  },
+  "cookingRecipes": {
+    "pao": {
+      "name": "🍞 Pão",
+      "requires": {
+        "trigo": 3
+      },
+      "gold": 10,
+      "sellPrice": 50,
+      "energy": 10
+    },
+    "sopa": {
+      "name": "🍲 Sopa",
+      "requires": {
+        "cenoura": 2,
+        "batata": 2
+      },
+      "gold": 15,
+      "sellPrice": 80,
+      "energy": 20
+    },
+    "salada": {
+      "name": "🥗 Salada",
+      "requires": {
+        "alface": 2,
+        "tomate": 2
+      },
+      "gold": 12,
+      "sellPrice": 60,
+      "energy": 15
+    },
+    "bolo": {
+      "name": "🍰 Bolo",
+      "requires": {
+        "trigo": 5,
+        "ovo": 3
+      },
+      "gold": 25,
+      "sellPrice": 120,
+      "energy": 30
+    },
+    "pizza": {
+      "name": "🍕 Pizza",
+      "requires": {
+        "trigo": 4,
+        "tomate": 3,
+        "queijo": 2
+      },
+      "gold": 35,
+      "sellPrice": 150,
+      "energy": 40
+    },
+    "hamburguer": {
+      "name": "🍔 Hambúrguer",
+      "requires": {
+        "carne": 2,
+        "trigo": 3,
+        "alface": 1
+      },
+      "gold": 40,
+      "sellPrice": 180,
+      "energy": 50
+    },
+    "sushi": {
+      "name": "🍣 Sushi",
+      "requires": {
+        "peixe": 4,
+        "arroz": 3
+      },
+      "gold": 50,
+      "sellPrice": 200,
+      "energy": 45
+    },
+    "macarrao": {
+      "name": "🍝 Macarrão",
+      "requires": {
+        "trigo": 3,
+        "tomate": 2
+      },
+      "gold": 20,
+      "sellPrice": 90,
+      "energy": 25
+    }
+  },
+  "dungeonParties": {
+    "party_1779117207358": {
+      "id": "party_1779117207358",
+      "type": "floresta",
+      "leader": "20285801652318@lid",
+      "members": [
+        "20285801652318@lid"
+      ],
+      "maxMembers": 2,
+      "created": 1779117207358,
+      "status": "waiting"
+    },
+    "party_1780364649067": {
+      "id": "party_1780364649067",
+      "type": "vulcao",
+      "leader": "131499735138534@lid",
+      "members": [
+        "131499735138534@lid"
+      ],
+      "maxMembers": 4,
+      "created": 1780364649067,
+      "status": "waiting"
+    }
+  },
+  "seeds": {
+    "trigo": {
+      "name": "🌾 Trigo",
+      "cost": 20,
+      "growTime": 300000,
+      "yield": {
+        "trigo": 3
+      }
+    },
+    "cenoura": {
+      "name": "🥕 Cenoura",
+      "cost": 15,
+      "growTime": 240000,
+      "yield": {
+        "cenoura": 2
+      }
+    },
+    "batata": {
+      "name": "🥔 Batata",
+      "cost": 15,
+      "growTime": 240000,
+      "yield": {
+        "batata": 2
+      }
+    },
+    "tomate": {
+      "name": "🍅 Tomate",
+      "cost": 18,
+      "growTime": 360000,
+      "yield": {
+        "tomate": 3
+      }
+    },
+    "alface": {
+      "name": "🥬 Alface",
+      "cost": 12,
+      "growTime": 180000,
+      "yield": {
+        "alface": 2
+      }
+    },
+    "milho": {
+      "name": "🌽 Milho",
+      "cost": 25,
+      "growTime": 420000,
+      "yield": {
+        "milho": 4
+      }
+    },
+    "arroz": {
+      "name": "🌾 Arroz",
+      "cost": 22,
+      "growTime": 480000,
+      "yield": {
+        "arroz": 4
+      }
+    },
+    "cana": {
+      "name": "🌿 Cana-de-açúcar",
+      "cost": 30,
+      "growTime": 600000,
+      "yield": {
+        "acucar": 5
+      }
+    },
+    "galinha": {
+      "name": "🐔 Galinha",
+      "cost": 35,
+      "growTime": 900000,
+      "yield": {
+        "ovo": 2
+      }
+    },
+    "vaca": {
+      "name": "🐄 Vaca",
+      "cost": 50,
+      "growTime": 1200000,
+      "yield": {
+        "queijo": 3
+      }
+    }
+  },
+  "stockMarket": {
+    "prices": {
+      "tech": 43.19299928470677,
+      "gold": 90.70904853771185,
+      "crypto": 200.7812445815459,
+      "energy": 85.60647442601655
+    },
+    "lastUpdate": 1778768501700
+  }
+}

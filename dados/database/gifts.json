@@ -1,0 +1,81 @@
+{
+  "users": {
+    "212781672431750@lid": {
+      "lastDailyBox": 1779318426108,
+      "giftsSent": 0,
+      "giftsReceived": 0,
+      "giftsToday": 0,
+      "lastGiftDate": null,
+      "inventory": {
+        "⭐": 1,
+        "🌟": 1
+      }
+    },
+    "132234241675451@lid": {
+      "lastDailyBox": 1778848688122,
+      "giftsSent": 0,
+      "giftsReceived": 0,
+      "giftsToday": 0,
+      "lastGiftDate": null,
+      "inventory": {
+        "🏆": 1,
+        "🌟": 1
+      }
+    },
+    "99037667717232@lid": {
+      "lastDailyBox": null,
+      "giftsSent": 0,
+      "giftsReceived": 0,
+      "giftsToday": 0,
+      "lastGiftDate": null,
+      "inventory": {
+        "💫": 1
+      }
+    },
+    "248970764910787@lid": {
+      "lastDailyBox": 1780183888349,
+      "giftsSent": 0,
+      "giftsReceived": 0,
+      "giftsToday": 0,
+      "lastGiftDate": null,
+      "inventory": {
+        "🔮": 1,
+        "🏆": 2
+      }
+    },
+    "30396070780974@lid": {
+      "lastDailyBox": null,
+      "giftsSent": 0,
+      "giftsReceived": 0,
+      "giftsToday": 0,
+      "lastGiftDate": null,
+      "inventory": {
+        "⭐": 1
+      }
+    },
+    "88004618117369@lid": {
+      "lastDailyBox": 1779338159061,
+      "giftsSent": 0,
+      "giftsReceived": 0,
+      "giftsToday": 0,
+      "lastGiftDate": null,
+      "inventory": {
+        "⭐": 2,
+        "🏆": 1,
+        "🔮": 2,
+        "💎": 1,
+        "👑": 1,
+        "💫": 1
+      }
+    },
+    "131499735138534@lid": {
+      "lastDailyBox": 1780184165343,
+      "giftsSent": 0,
+      "giftsReceived": 0,
+      "giftsToday": 0,
+      "lastGiftDate": null,
+      "inventory": {}
+    }
+  },
+  "history": []
+}

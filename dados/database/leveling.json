@@ -1,0 +1,7767 @@
+{
+  "users": {
+    "262087913799765@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1778590319119
+    },
+    "242683368972405@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1778590420355
+    },
+    "132234241675451@lid": {
+      "level": 1,
+      "xp": 90,
+      "messages": 16,
+      "commands": 2,
+      "patent": "Iniciante",
+      "lastMessage": 1778594820131
+    },
+    "255404860825631@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1778590936126
+    },
+    "88043138629827@lid": {
+      "level": 2,
+      "xp": 105,
+      "messages": 41,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1778594054910
+    },
+    "88004618117369@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1778594900151
+    },
+    "127968735162448@lid": {
+      "level": 3,
+      "xp": 5,
+      "messages": 43,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1778594435180
+    },
+    "165811826257966@lid": {
+      "level": 3,
+      "xp": 110,
+      "messages": 64,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1780880472480
+    },
+    "45067192512596@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1778594668164
+    },
+    "172817236623462@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1778593299380
+    },
+    "163724186906707@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1778594080889
+    },
+    "17498451783851@lid": {
+      "level": 2,
+      "xp": 15,
+      "messages": 18,
+      "commands": 5,
+      "patent": "Aprendiz",
+      "lastMessage": 1778594805754
+    },
+    "29614235762890@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1778594868461
+    },
+    "30396070780974@lid": {
+      "level": 29,
+      "xp": 172,
+      "messages": 2687,
+      "commands": 29,
+      "patent": "Lenda",
+      "lastMessage": 1782701682452
+    },
+    "20285801652318@lid": {
+      "level": 24,
+      "xp": 205,
+      "messages": 86,
+      "commands": 4,
+      "patent": "Mestre",
+      "lastMessage": 1782841523048
+    },
+    "99820022808704@lid": {
+      "level": 4,
+      "xp": 114,
+      "messages": 76,
+      "commands": 13,
+      "patent": "Aprendiz",
+      "lastMessage": 1782841924316
+    },
+    "212781672431750@lid": {
+      "level": 42,
+      "xp": 984,
+      "messages": 9468,
+      "commands": 482,
+      "patent": "Imperador",
+      "lastMessage": 1782941561460
+    },
+    "28566498635988@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780273656382
+    },
+    "147305181249701@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780273355062
+    },
+    "74904850460747@lid": {
+      "level": 1,
+      "xp": 70,
+      "messages": 14,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782761248208
+    },
+    "2182497730629@lid": {
+      "level": 47,
+      "xp": 1206,
+      "messages": 15424,
+      "commands": 649,
+      "patent": "Imperador",
+      "lastMessage": 1782941445801
+    },
+    "59374349377753@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780273079374
+    },
+    "142121122156603@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781914091163
+    },
+    "53490244165792@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780276191154
+    },
+    "237327007883492@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780277237480
+    },
+    "100116006473750@lid": {
+      "level": 11,
+      "xp": 174,
+      "messages": 338,
+      "commands": 15,
+      "patent": "Aventureiro",
+      "lastMessage": 1782679771803
+    },
+    "26569405903092@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780277587405
+    },
+    "271111589765290@lid": {
+      "level": 5,
+      "xp": 116,
+      "messages": 115,
+      "commands": 1,
+      "patent": "Explorador",
+      "lastMessage": 1782780793025
+    },
+    "215423412916300@lid": {
+      "level": 5,
+      "xp": 1,
+      "messages": 93,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782165018488
+    },
+    "53619160289398@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780872317259
+    },
+    "49602929659935@lid": {
+      "level": 20,
+      "xp": 107,
+      "messages": 1043,
+      "commands": 0,
+      "patent": "Mestre",
+      "lastMessage": 1781711709688
+    },
+    "260975567573239@lid": {
+      "level": 1,
+      "xp": 70,
+      "messages": 14,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857343983
+    },
+    "46557915271297@lid": {
+      "level": 3,
+      "xp": 35,
+      "messages": 49,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1780882791346
+    },
+    "143590017785864@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780854681476
+    },
+    "227535254249699@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855080747
+    },
+    "182622445691007@lid": {
+      "level": 2,
+      "xp": 60,
+      "messages": 32,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782852195985
+    },
+    "222677293862983@lid": {
+      "level": 6,
+      "xp": 75,
+      "messages": 134,
+      "commands": 3,
+      "patent": "Explorador",
+      "lastMessage": 1782923641001
+    },
+    "112296835678405@lid": {
+      "level": 2,
+      "xp": 55,
+      "messages": 31,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1780889909280
+    },
+    "269256449122553@lid": {
+      "level": 10,
+      "xp": 19,
+      "messages": 274,
+      "commands": 1,
+      "patent": "Aventureiro",
+      "lastMessage": 1782709148844
+    },
+    "267568560484544@lid": {
+      "level": 9,
+      "xp": 163,
+      "messages": 256,
+      "commands": 5,
+      "patent": "Explorador",
+      "lastMessage": 1782517061356
+    },
+    "68818596552944@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857333578
+    },
+    "40141418672224@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855181915
+    },
+    "11003857236149@lid": {
+      "level": 1,
+      "xp": 80,
+      "messages": 16,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780894104333
+    },
+    "260980114247717@lid": {
+      "level": 43,
+      "xp": 1941,
+      "messages": 10637,
+      "commands": 500,
+      "patent": "Imperador",
+      "lastMessage": 1782941250270
+    },
+    "230502623653948@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857359993
+    },
+    "29961742225530@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857334751
+    },
+    "191345591341284@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855182861
+    },
+    "261169176703230@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855183024
+    },
+    "8452545978523@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855183038
+    },
+    "245625622909114@lid": {
+      "level": 4,
+      "xp": 34,
+      "messages": 73,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782937554927
+    },
+    "104763597316097@lid": {
+      "level": 3,
+      "xp": 75,
+      "messages": 57,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1780894328151
+    },
+    "156736744894645@lid": {
+      "level": 2,
+      "xp": 95,
+      "messages": 39,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782762020480
+    },
+    "190705825792072@lid": {
+      "level": 16,
+      "xp": 298,
+      "messages": 654,
+      "commands": 40,
+      "patent": "Veterano",
+      "lastMessage": 1782766429242
+    },
+    "162431988961328@lid": {
+      "level": 5,
+      "xp": 1,
+      "messages": 91,
+      "commands": 2,
+      "patent": "Explorador",
+      "lastMessage": 1782769895834
+    },
+    "225249660518526@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766428553
+    },
+    "237872552640734@lid": {
+      "level": 12,
+      "xp": 150,
+      "messages": 395,
+      "commands": 5,
+      "patent": "Aventureiro",
+      "lastMessage": 1782867072342
+    },
+    "93652365889790@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780866629214
+    },
+    "24134125916415@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855184476
+    },
+    "90027396726910@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855184488
+    },
+    "47717355126816@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855184649
+    },
+    "170274498547739@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857339087
+    },
+    "220817522745448@lid": {
+      "level": 4,
+      "xp": 129,
+      "messages": 91,
+      "commands": 1,
+      "patent": "Aprendiz",
+      "lastMessage": 1782917693778
+    },
+    "68630003871864@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855185325
+    },
+    "95988710670403@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855185343
+    },
+    "10596389011659@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857334119
+    },
+    "13001117708290@lid": {
+      "level": 6,
+      "xp": 15,
+      "messages": 121,
+      "commands": 4,
+      "patent": "Explorador",
+      "lastMessage": 1782941506361
+    },
+    "140686351409369@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186800
+    },
+    "267748898828376@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186810
+    },
+    "171425784684747@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186826
+    },
+    "191259893346459@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186836
+    },
+    "207434874400799@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782071764976
+    },
+    "99488807002235@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186864
+    },
+    "21565282451628@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186880
+    },
+    "67057945202818@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186896
+    },
+    "9620928110594@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186908
+    },
+    "182124145602788@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186926
+    },
+    "86865763901555@lid": {
+      "level": 2,
+      "xp": 35,
+      "messages": 27,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782867057694
+    },
+    "187978571878505@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186959
+    },
+    "102980565135488@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855186970
+    },
+    "200205739774013@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855187161
+    },
+    "247055477952659@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855187316
+    },
+    "213241452069088@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188521
+    },
+    "88815679066349@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188538
+    },
+    "193360132358196@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188555
+    },
+    "171567518609568@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188571
+    },
+    "98252342980726@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857334643
+    },
+    "154705258897535@lid": {
+      "level": 2,
+      "xp": 0,
+      "messages": 20,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782789642742
+    },
+    "131954666168436@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188633
+    },
+    "121242950611099@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857336257
+    },
+    "64236235563115@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782334282295
+    },
+    "102976957993128@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188686
+    },
+    "78104634630205@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780891890009
+    },
+    "4956962684997@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188724
+    },
+    "3853391003896@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188744
+    },
+    "99037667717232@lid": {
+      "level": 24,
+      "xp": 215,
+      "messages": 1606,
+      "commands": 26,
+      "patent": "Mestre",
+      "lastMessage": 1782941549427
+    },
+    "143641523806414@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855188765
+    },
+    "59258116780158@lid": {
+      "level": 14,
+      "xp": 292,
+      "messages": 504,
+      "commands": 44,
+      "patent": "Aventureiro",
+      "lastMessage": 1782928372177
+    },
+    "130317998420158@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855189641
+    },
+    "101173038211312@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766442875
+    },
+    "92260192534709@lid": {
+      "level": 7,
+      "xp": 169,
+      "messages": 188,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782529953198
+    },
+    "97977565769842@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857693073
+    },
+    "254189754151118@lid": {
+      "level": 1,
+      "xp": 80,
+      "messages": 16,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780879765737
+    },
+    "41421386031162@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889703124
+    },
+    "154606508179697@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855189805
+    },
+    "195305802858546@lid": {
+      "level": 19,
+      "xp": 122,
+      "messages": 864,
+      "commands": 71,
+      "patent": "Veterano",
+      "lastMessage": 1782406982739
+    },
+    "63025004433634@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857338413
+    },
+    "139110400413797@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857334484
+    },
+    "258724736315399@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855190025
+    },
+    "165240528445654@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855190145
+    },
+    "31405035761747@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855190163
+    },
+    "51247767928911@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855190191
+    },
+    "61285559439511@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857342836
+    },
+    "143211976765554@lid": {
+      "level": 6,
+      "xp": 125,
+      "messages": 147,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782938045919
+    },
+    "22596544364725@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855190517
+    },
+    "105227369853141@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781908911839
+    },
+    "261701115113653@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855190542
+    },
+    "10789511545073@lid": {
+      "level": 3,
+      "xp": 60,
+      "messages": 54,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782766427108
+    },
+    "155718904737825@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855190595
+    },
+    "89361509011539@lid": {
+      "level": 9,
+      "xp": 103,
+      "messages": 246,
+      "commands": 3,
+      "patent": "Explorador",
+      "lastMessage": 1782939247232
+    },
+    "216200617418851@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857339065
+    },
+    "149653857267726@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855193191
+    },
+    "139222069543009@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780866622962
+    },
+    "69471884587166@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857592867
+    },
+    "26835693871179@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857338935
+    },
+    "151372481732787@lid": {
+      "level": 1,
+      "xp": 85,
+      "messages": 17,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780873199064
+    },
+    "124137792086105@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855193229
+    },
+    "216221538644046@lid": {
+      "level": 4,
+      "xp": 84,
+      "messages": 83,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782613794888
+    },
+    "173366623400182@lid": {
+      "level": 2,
+      "xp": 100,
+      "messages": 38,
+      "commands": 2,
+      "patent": "Aprendiz",
+      "lastMessage": 1780885795191
+    },
+    "220018457505864@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857333530
+    },
+    "75914184544380@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855193272
+    },
+    "150380176498827@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855193284
+    },
+    "103023984541844@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857343960
+    },
+    "53258349465757@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857335114
+    },
+    "137653920002103@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855193688
+    },
+    "129506786439349@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883887829
+    },
+    "177636307411054@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855194185
+    },
+    "53614781440141@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857334797
+    },
+    "74162039181397@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857337599
+    },
+    "240729158864954@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857422807
+    },
+    "31414112235616@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857355651
+    },
+    "3136081146100@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855198405
+    },
+    "262074911432930@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857338164
+    },
+    "172679764144163@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780861386390
+    },
+    "88021764468987@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857363364
+    },
+    "276329622728789@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855203035
+    },
+    "78980203978949@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782769390933
+    },
+    "260967095124193@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857670411
+    },
+    "39153743974436@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780875720230
+    },
+    "130254194667622@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780881309265
+    },
+    "152867079979066@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781723328128
+    },
+    "270450164764865@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855224878
+    },
+    "39041839943720@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780865587262
+    },
+    "115174547685420@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855241919
+    },
+    "242464074027198@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855245936
+    },
+    "36503480742011@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855250351
+    },
+    "29915118362844@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855267025
+    },
+    "27892155154561@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857446945
+    },
+    "131499735138534@lid": {
+      "level": 2,
+      "xp": 35,
+      "messages": 23,
+      "commands": 4,
+      "patent": "Aprendiz",
+      "lastMessage": 1782933377544
+    },
+    "104888050688115@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780855341722
+    },
+    "155142942928908@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857334618
+    },
+    "115715092820163@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780885632826
+    },
+    "163221759602705@lid": {
+      "level": 9,
+      "xp": 108,
+      "messages": 249,
+      "commands": 1,
+      "patent": "Explorador",
+      "lastMessage": 1781815736159
+    },
+    "9909261365324@lid": {
+      "level": 13,
+      "xp": 75,
+      "messages": 442,
+      "commands": 0,
+      "patent": "Aventureiro",
+      "lastMessage": 1782863869601
+    },
+    "60026966270171@lid": {
+      "level": 4,
+      "xp": 19,
+      "messages": 70,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1780891954417
+    },
+    "66787462914061@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780884433335
+    },
+    "58983456993473@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857336718
+    },
+    "173319848468554@lid": {
+      "level": 3,
+      "xp": 0,
+      "messages": 42,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782766426502
+    },
+    "236476621189351@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782927980370
+    },
+    "266683797221519@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857336362
+    },
+    "178417941094459@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857337424
+    },
+    "117296261509334@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780857343702
+    },
+    "175158077718667@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880046146
+    },
+    "11940646645914@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780895787446
+    },
+    "171172230656057@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780858633535
+    },
+    "11171931385976@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780872315479
+    },
+    "27947973001312@lid": {
+      "level": 13,
+      "xp": 80,
+      "messages": 426,
+      "commands": 17,
+      "patent": "Aventureiro",
+      "lastMessage": 1782517016479
+    },
+    "120264016818296@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780860917725
+    },
+    "48413609578626@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780863517641
+    },
+    "156079833018533@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886575463
+    },
+    "184486528598237@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780863351055
+    },
+    "41326494138421@lid": {
+      "level": 4,
+      "xp": 69,
+      "messages": 80,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1780887341338
+    },
+    "157578810114143@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780865308412
+    },
+    "14303012909285@lid": {
+      "level": 1,
+      "xp": 85,
+      "messages": 17,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780895816800
+    },
+    "18920052367557@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780877377847
+    },
+    "43663375728821@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780875393264
+    },
+    "229875977818184@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780876887074
+    },
+    "53674994843882@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780877951069
+    },
+    "51531705491626@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780877977945
+    },
+    "115522574241830@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780879357109
+    },
+    "98875163586796@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780879626293
+    },
+    "52279063371870@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780879892417
+    },
+    "125060958392557@lid": {
+      "level": 1,
+      "xp": 90,
+      "messages": 18,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880038738
+    },
+    "2139514474542@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780879978690
+    },
+    "119031159886073@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880143995
+    },
+    "132001591984228@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880099677
+    },
+    "53941115088918@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880141126
+    },
+    "111750821187693@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880184968
+    },
+    "245462481301734@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880327868
+    },
+    "62363076145401@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880431449
+    },
+    "37731472302221@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880518621
+    },
+    "121140274008231@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880525539
+    },
+    "147184469172268@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880673546
+    },
+    "118507459084424@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880736902
+    },
+    "223183881908453@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880778036
+    },
+    "72448330477643@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780880868913
+    },
+    "234200976371818@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780881016055
+    },
+    "193433113223228@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780881072867
+    },
+    "196237609443480@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882673176
+    },
+    "230502959157373@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883353348
+    },
+    "280758455390405@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882623599
+    },
+    "99545027461138@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883141017
+    },
+    "183009294737501@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780881201635
+    },
+    "125289162137668@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882670285
+    },
+    "190701631459566@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780881349193
+    },
+    "164717012189185@lid": {
+      "level": 1,
+      "xp": 80,
+      "messages": 16,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882721199
+    },
+    "178778584158423@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780881391045
+    },
+    "207468462379185@lid": {
+      "level": 18,
+      "xp": 497,
+      "messages": 908,
+      "commands": 1,
+      "patent": "Veterano",
+      "lastMessage": 1782697960467
+    },
+    "78009809788929@lid": {
+      "level": 2,
+      "xp": 90,
+      "messages": 38,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1780891394278
+    },
+    "172422133186764@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882708028
+    },
+    "271768535232628@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882481727
+    },
+    "99995512488128@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883030274
+    },
+    "52837375598653@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882510745
+    },
+    "22373222887559@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523513586
+    },
+    "280758321168522@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882689231
+    },
+    "53966951968778@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882723352
+    },
+    "185929419472975@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780882800247
+    },
+    "262908520960108@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883129669
+    },
+    "135558361833482@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883331276
+    },
+    "195880741298248@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883449846
+    },
+    "270626392686698@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883455179
+    },
+    "247085928562921@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886718919
+    },
+    "72521009348717@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782937431748
+    },
+    "47193855676539@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883996862
+    },
+    "147790042759205@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780884005199
+    },
+    "225026640978058@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883942824
+    },
+    "17992238809303@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883950206
+    },
+    "39411140059258@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883959049
+    },
+    "25392568074373@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780883968674
+    },
+    "249598249591031@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780885723255
+    },
+    "69308558373119@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780890223953
+    },
+    "85715366969463@lid": {
+      "level": 1,
+      "xp": 65,
+      "messages": 13,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780894362280
+    },
+    "225331801788521@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780884440017
+    },
+    "258703345352817@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780884551269
+    },
+    "10952351174853@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886312397
+    },
+    "73461741424676@lid": {
+      "level": 1,
+      "xp": 80,
+      "messages": 16,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780885368241
+    },
+    "53437999915260@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780884898601
+    },
+    "78138658840734@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780884910930
+    },
+    "53005013545203@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780885021180
+    },
+    "87506234175500@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886296059
+    },
+    "6382438862871@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780887616040
+    },
+    "131069919633447@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780892320182
+    },
+    "133462535200904@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780885368249
+    },
+    "72185800593572@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886215173
+    },
+    "49078725566591@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886227894
+    },
+    "128501797617879@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886230720
+    },
+    "228995476004921@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886001764
+    },
+    "136808230854873@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886457711
+    },
+    "47369915773032@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886807880
+    },
+    "140802667888731@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886393043
+    },
+    "245883337703553@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782928841073
+    },
+    "220576719327431@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886757665
+    },
+    "169071437947086@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886779138
+    },
+    "144745263321230@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886786431
+    },
+    "8590068859127@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780886862701
+    },
+    "27964733431830@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780887057226
+    },
+    "90602553250018@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780887457967
+    },
+    "1030976753779@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780887904481
+    },
+    "83400060866568@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780887903267
+    },
+    "67221304950970@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780887937846
+    },
+    "98977823379610@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780888111930
+    },
+    "281260681375987@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780888241255
+    },
+    "41537333424281@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780888308101
+    },
+    "68814519705771@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780888358626
+    },
+    "260108068077610@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780888489482
+    },
+    "176167411802166@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780888517760
+    },
+    "43513068699785@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889134930
+    },
+    "154348843733241@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889164224
+    },
+    "181716140433457@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889369486
+    },
+    "164690906873983@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889399629
+    },
+    "246536139210993@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889456939
+    },
+    "59275397361736@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889468815
+    },
+    "200171916918918@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889655582
+    },
+    "194876188668039@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889762553
+    },
+    "226513102307501@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889814637
+    },
+    "104492980777164@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889830351
+    },
+    "2435615596554@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780889875180
+    },
+    "33896452358203@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780890585860
+    },
+    "87785021149378@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780890832143
+    },
+    "266816454717504@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780891257291
+    },
+    "177017765003372@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780891331662
+    },
+    "225443152142392@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780891418975
+    },
+    "210707488448719@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780892146329
+    },
+    "163127639433267@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780892149013
+    },
+    "185577114710122@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780892159530
+    },
+    "27212946342047@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780892176748
+    },
+    "81854174642181@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780893174807
+    },
+    "91779844051184@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780893229723
+    },
+    "170755568464004@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780893325994
+    },
+    "197422735192305@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780893485800
+    },
+    "51754909589673@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780893731537
+    },
+    "53807568421011@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780894028384
+    },
+    "61349967204482@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780894831487
+    },
+    "278769868767478@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780894928134
+    },
+    "127990797201443@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780895095814
+    },
+    "62191143223540@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780895524781
+    },
+    "265528451031056@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780895528432
+    },
+    "218382477557812@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780895722378
+    },
+    "153231581782262@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780896038347
+    },
+    "260382845325489@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780896548943
+    },
+    "184473945690170@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780896850196
+    },
+    "227345872982184@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780896980460
+    },
+    "226512515129413@lid": {
+      "level": 1,
+      "xp": 75,
+      "messages": 15,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782166214367
+    },
+    "65176162320510@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780898040142
+    },
+    "173521477066797@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780898328400
+    },
+    "165550084858045@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780899103427
+    },
+    "160709757378600@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780899293341
+    },
+    "19198705197143@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780899389491
+    },
+    "142288625881226@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780901276365
+    },
+    "222625972355197@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780902102502
+    },
+    "9187706798099@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780902260869
+    },
+    "69175515050200@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780902717027
+    },
+    "193660276727824@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780902963991
+    },
+    "133982142378189@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780903202101
+    },
+    "228737090117793@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780904527186
+    },
+    "112382718251014@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780904780098
+    },
+    "200962258022509@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780906667866
+    },
+    "171356780028016@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780905770499
+    },
+    "77400125776105@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780906797275
+    },
+    "78108963156157@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780907355833
+    },
+    "212910219485310@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780908728083
+    },
+    "250715142398099@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780908974093
+    },
+    "103474922557475@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1780909042512
+    },
+    "167984760914049@lid": {
+      "level": 10,
+      "xp": 84,
+      "messages": 288,
+      "commands": 0,
+      "patent": "Aventureiro",
+      "lastMessage": 1781969679440
+    },
+    "168019724636376@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781649858358
+    },
+    "137366090051584@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766431580
+    },
+    "69145366392963@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781652834011
+    },
+    "43328552869889@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766433791
+    },
+    "138178442874960@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781657613862
+    },
+    "99227384463570@lid": {
+      "level": 2,
+      "xp": 25,
+      "messages": 23,
+      "commands": 2,
+      "patent": "Aprendiz",
+      "lastMessage": 1782700236766
+    },
+    "257638612889694@lid": {
+      "level": 4,
+      "xp": 119,
+      "messages": 88,
+      "commands": 2,
+      "patent": "Aprendiz",
+      "lastMessage": 1781815673380
+    },
+    "5111615078472@lid": {
+      "level": 16,
+      "xp": 338,
+      "messages": 690,
+      "commands": 12,
+      "patent": "Veterano",
+      "lastMessage": 1782690064547
+    },
+    "147455521849516@lid": {
+      "level": 2,
+      "xp": 25,
+      "messages": 25,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1781925630681
+    },
+    "10304331190459@lid": {
+      "level": 16,
+      "xp": 388,
+      "messages": 677,
+      "commands": 35,
+      "patent": "Veterano",
+      "lastMessage": 1782878815195
+    },
+    "78387699818742@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781667318676
+    },
+    "56273416524030@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781689258081
+    },
+    "72907757744131@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782160814118
+    },
+    "174707106181245@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781693004363
+    },
+    "253600806736014@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781704142627
+    },
+    "202637110726681@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781787736525
+    },
+    "148992751079456@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781701518230
+    },
+    "240158179881158@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781701794534
+    },
+    "121672816443533@lid": {
+      "level": 4,
+      "xp": 64,
+      "messages": 79,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782940537392
+    },
+    "143126060609731@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781703115686
+    },
+    "143039641186422@lid": {
+      "level": 21,
+      "xp": 131,
+      "messages": 1143,
+      "commands": 27,
+      "patent": "Mestre",
+      "lastMessage": 1782933717405
+    },
+    "126796611747954@lid": {
+      "level": 2,
+      "xp": 25,
+      "messages": 25,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1781704391090
+    },
+    "70562353266850@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781704876117
+    },
+    "39462562222263@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781704109275
+    },
+    "119065586733164@lid": {
+      "level": 15,
+      "xp": 102,
+      "messages": 577,
+      "commands": 2,
+      "patent": "Veterano",
+      "lastMessage": 1782269183437
+    },
+    "31048385724531@lid": {
+      "level": 4,
+      "xp": 59,
+      "messages": 78,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1781746284362
+    },
+    "43689044906041@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781704707701
+    },
+    "107958314758213@lid": {
+      "level": 2,
+      "xp": 40,
+      "messages": 28,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1781815410040
+    },
+    "191264188321794@lid": {
+      "level": 2,
+      "xp": 95,
+      "messages": 39,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1781707936385
+    },
+    "47373808042226@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781705268612
+    },
+    "267121917464630@lid": {
+      "level": 3,
+      "xp": 15,
+      "messages": 45,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782044743823
+    },
+    "211858137026562@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781708426511
+    },
+    "143675833204937@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781709962184
+    },
+    "167130850955500@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781713504090
+    },
+    "218438429634597@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781716308640
+    },
+    "31293786091539@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781720732661
+    },
+    "248970764910787@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 3,
+      "commands": 1,
+      "patent": "Iniciante",
+      "lastMessage": 1782942376336
+    },
+    "232152327286899@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782091396787
+    },
+    "222093060882562@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781730239963
+    },
+    "88159354400829@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782414723894
+    },
+    "233200148345062@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781795877539
+    },
+    "151462709567639@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781798664192
+    },
+    "250397230915829@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781918058427
+    },
+    "81562200760544@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781789216314
+    },
+    "98402750697579@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781794607835
+    },
+    "232027773235341@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781795328307
+    },
+    "88279596683411@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781795562576
+    },
+    "160280411656228@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781810410344
+    },
+    "136919363104817@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781813408525
+    },
+    "152416242647081@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766426488
+    },
+    "141816145916154@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781825584538
+    },
+    "276660888829998@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427344
+    },
+    "146132655173741@lid": {
+      "level": 7,
+      "xp": 174,
+      "messages": 189,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1781995217722
+    },
+    "5521979777037@s.whatsapp.net": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782696850835
+    },
+    "115612634378308@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781832180111
+    },
+    "118713500061872@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782334285186
+    },
+    "252643666587901@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781899522062
+    },
+    "229227068653805@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782334281894
+    },
+    "152188206772380@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781891383560
+    },
+    "130683724947530@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781909113903
+    },
+    "36069840015480@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781912783302
+    },
+    "156126859493593@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781917214660
+    },
+    "204930723872955@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781956241753
+    },
+    "219404780499082@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781980802346
+    },
+    "259983782506582@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782146468420
+    },
+    "236545659379957@lid": {
+      "level": 2,
+      "xp": 50,
+      "messages": 30,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1781978685771
+    },
+    "42976281686188@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1781977132747
+    },
+    "220834618683423@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766470562
+    },
+    "98072155668635@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782007085272
+    },
+    "25826175279255@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782006882307
+    },
+    "110625556545593@lid": {
+      "level": 7,
+      "xp": 74,
+      "messages": 169,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782766431378
+    },
+    "211832501485660@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782016914597
+    },
+    "216608773566466@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782083720657
+    },
+    "260481914777667@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782837367263
+    },
+    "229630577479821@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782049320814
+    },
+    "189335747961068@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782428748116
+    },
+    "27475123949819@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782080589591
+    },
+    "141390591836396@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782077882756
+    },
+    "104600422117605@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782063558555
+    },
+    "9118450503779@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782077836541
+    },
+    "255684318908653@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782063584943
+    },
+    "102967998980149@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782077581592
+    },
+    "158635288178807@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782077556898
+    },
+    "152957358207220@lid": {
+      "level": 2,
+      "xp": 25,
+      "messages": 25,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782700091815
+    },
+    "70768713019620@lid": {
+      "level": 1,
+      "xp": 90,
+      "messages": 18,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782078535348
+    },
+    "181987042136164@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782064024659
+    },
+    "212043223326730@lid": {
+      "level": 2,
+      "xp": 15,
+      "messages": 23,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782179600783
+    },
+    "207593486213168@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782078676464
+    },
+    "156844404297920@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782483683403
+    },
+    "109801627451409@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782079329461
+    },
+    "108821921955896@lid": {
+      "level": 2,
+      "xp": 100,
+      "messages": 40,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782766455629
+    },
+    "279490886406335@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782077642273
+    },
+    "101107841925326@lid": {
+      "level": 12,
+      "xp": 260,
+      "messages": 399,
+      "commands": 23,
+      "patent": "Aventureiro",
+      "lastMessage": 1782930287934
+    },
+    "20865639043326@lid": {
+      "level": 4,
+      "xp": 44,
+      "messages": 75,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782690038561
+    },
+    "170536441217040@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782088265025
+    },
+    "186904796508200@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782088728287
+    },
+    "198574289735915@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782097613717
+    },
+    "61350151753796@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782097631468
+    },
+    "83537801797770@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782097733711
+    },
+    "162801540694204@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782099520471
+    },
+    "60585563652199@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782099621183
+    },
+    "3415119790219@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427432
+    },
+    "150822407123075@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782125553005
+    },
+    "38273175023758@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782132765792
+    },
+    "99175945510973@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782132373884
+    },
+    "96091940880505@lid": {
+      "level": 4,
+      "xp": 104,
+      "messages": 87,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782249214445
+    },
+    "131053159243820@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782134092643
+    },
+    "208911588147409@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782143236812
+    },
+    "72997985628372@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782762032255
+    },
+    "274724043124871@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782153712531
+    },
+    "101563695677583@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523531657
+    },
+    "87308648878225@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782160031072
+    },
+    "53974904369223@lid": {
+      "level": 2,
+      "xp": 0,
+      "messages": 20,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782250514327
+    },
+    "41094968537298@lid": {
+      "level": 5,
+      "xp": 106,
+      "messages": 114,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782873209142
+    },
+    "60163952226547@lid": {
+      "level": 4,
+      "xp": 74,
+      "messages": 81,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782234457131
+    },
+    "185354262950005@lid": {
+      "level": 3,
+      "xp": 75,
+      "messages": 56,
+      "commands": 1,
+      "patent": "Aprendiz",
+      "lastMessage": 1782180717280
+    },
+    "229192507621482@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782165410884
+    },
+    "257376485667037@lid": {
+      "level": 14,
+      "xp": 262,
+      "messages": 524,
+      "commands": 18,
+      "patent": "Aventureiro",
+      "lastMessage": 1782775707843
+    },
+    "104398189510737@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427178
+    },
+    "14637584097448@lid": {
+      "level": 1,
+      "xp": 65,
+      "messages": 13,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782169484898
+    },
+    "249048510546098@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782776848399
+    },
+    "8848270172307@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782167700686
+    },
+    "31152035369032@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427137
+    },
+    "168436017713378@lid": {
+      "level": 10,
+      "xp": 99,
+      "messages": 291,
+      "commands": 0,
+      "patent": "Aventureiro",
+      "lastMessage": 1782781331312
+    },
+    "186677213556965@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782181675302
+    },
+    "180019309617404@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782221940928
+    },
+    "214864345706612@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782369616759
+    },
+    "76910784680163@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782224163369
+    },
+    "103750018576553@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523519564
+    },
+    "13675897323662@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 9,
+      "commands": 1,
+      "patent": "Iniciante",
+      "lastMessage": 1782513155725
+    },
+    "174672779952350@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782691195213
+    },
+    "142881415286950@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782235839427
+    },
+    "4192726999068@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782236418679
+    },
+    "261345186463813@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782338988297
+    },
+    "91693776908304@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782487582304
+    },
+    "228969706160178@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782240940102
+    },
+    "54362172866806@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782240990831
+    },
+    "154859911258115@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782242341338
+    },
+    "85689630765245@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782487645524
+    },
+    "91895757824105@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782247339956
+    },
+    "226646145679406@lid": {
+      "level": 14,
+      "xp": 327,
+      "messages": 555,
+      "commands": 0,
+      "patent": "Aventureiro",
+      "lastMessage": 1782322044690
+    },
+    "16699621396564@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782252417589
+    },
+    "230451537035519@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782256489546
+    },
+    "34042716119062@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782258245312
+    },
+    "240978451496970@lid": {
+      "level": 2,
+      "xp": 20,
+      "messages": 24,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782696812368
+    },
+    "96255250325536@lid": {
+      "level": 1,
+      "xp": 70,
+      "messages": 14,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782690036226
+    },
+    "67869157118115@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782487644956
+    },
+    "206915166568524@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782261453396
+    },
+    "198299378294811@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523515330
+    },
+    "280646853374186@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782262246693
+    },
+    "106184912728138@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782262621056
+    },
+    "21420679675991@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782262372832
+    },
+    "47455831896103@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782302592822
+    },
+    "140218434859109@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766720656
+    },
+    "77967346688058@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766426470
+    },
+    "88820443791524@lid": {
+      "level": 4,
+      "xp": 14,
+      "messages": 69,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782349908223
+    },
+    "55942687228087@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782487923229
+    },
+    "31225133719639@lid": {
+      "level": 20,
+      "xp": 12,
+      "messages": 1024,
+      "commands": 0,
+      "patent": "Mestre",
+      "lastMessage": 1782941386297
+    },
+    "177155019387113@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782728606543
+    },
+    "82653055324252@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782365293108
+    },
+    "258652258717724@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782331285455
+    },
+    "172838795374686@lid": {
+      "level": 1,
+      "xp": 80,
+      "messages": 16,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782334144030
+    },
+    "184121791897817@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427912
+    },
+    "98608858837091@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782941132428
+    },
+    "233397834240014@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427867
+    },
+    "280406284869851@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782758938593
+    },
+    "24052102086798@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782690040875
+    },
+    "232306946121947@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782334812663
+    },
+    "106009204912337@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782338531506
+    },
+    "118889509859421@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782342973675
+    },
+    "154563692773518@lid": {
+      "level": 6,
+      "xp": 110,
+      "messages": 144,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782941135583
+    },
+    "38857307324629@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782489439557
+    },
+    "233470899015907@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782350179070
+    },
+    "232186619928751@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782349608991
+    },
+    "41039217819791@lid": {
+      "level": 4,
+      "xp": 99,
+      "messages": 86,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782418525053
+    },
+    "70773209333810@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782359352131
+    },
+    "128828282245322@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766432664
+    },
+    "19783357562994@lid": {
+      "level": 15,
+      "xp": 57,
+      "messages": 562,
+      "commands": 8,
+      "patent": "Veterano",
+      "lastMessage": 1782919291658
+    },
+    "152613811142856@lid": {
+      "level": 4,
+      "xp": 49,
+      "messages": 76,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782835118510
+    },
+    "232169356185629@lid": {
+      "level": 2,
+      "xp": 35,
+      "messages": 27,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782417324108
+    },
+    "150904313499769@lid": {
+      "level": 1,
+      "xp": 80,
+      "messages": 16,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782487583853
+    },
+    "153442672730244@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782423547180
+    },
+    "6945700327498@lid": {
+      "level": 15,
+      "xp": 267,
+      "messages": 596,
+      "commands": 16,
+      "patent": "Veterano",
+      "lastMessage": 1782922174517
+    },
+    "195447234818170@lid": {
+      "level": 3,
+      "xp": 35,
+      "messages": 49,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782427706520
+    },
+    "36571747238051@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782427451045
+    },
+    "227337702490281@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782487588935
+    },
+    "20814082621632@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782427835779
+    },
+    "58175415967828@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782482124288
+    },
+    "20912648806467@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782487942488
+    },
+    "52037907660833@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782428383613
+    },
+    "270587939270656@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782556299635
+    },
+    "132766532378798@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782428482896
+    },
+    "148765470130397@lid": {
+      "level": 3,
+      "xp": 55,
+      "messages": 53,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782483606453
+    },
+    "79217064673505@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782514909918
+    },
+    "19104819875844@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782482652851
+    },
+    "108590178299919@lid": {
+      "level": 1,
+      "xp": 75,
+      "messages": 15,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782751062968
+    },
+    "177928298078447@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782487580397
+    },
+    "65722260652166@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782429201073
+    },
+    "189795108180160@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782530633516
+    },
+    "111209722466423@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782429553540
+    },
+    "18803903737984@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782482091612
+    },
+    "145123354644719@lid": {
+      "level": 2,
+      "xp": 40,
+      "messages": 28,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782774832895
+    },
+    "70274976329775@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782430529452
+    },
+    "243413765066916@lid": {
+      "level": 4,
+      "xp": 84,
+      "messages": 83,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782762022214
+    },
+    "91233863119095@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782430919783
+    },
+    "279439984332911@lid": {
+      "level": 2,
+      "xp": 30,
+      "messages": 26,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782490905831
+    },
+    "92458482430010@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782667417641
+    },
+    "24361507541216@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782482608150
+    },
+    "214422668759122@lid": {
+      "level": 1,
+      "xp": 65,
+      "messages": 13,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782494126055
+    },
+    "176154526875716@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782472961860
+    },
+    "156951761686547@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782473189943
+    },
+    "34781031084174@lid": {
+      "level": 2,
+      "xp": 75,
+      "messages": 35,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782568089347
+    },
+    "90933869686940@lid": {
+      "level": 1,
+      "xp": 90,
+      "messages": 18,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782493321944
+    },
+    "167297700356178@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782482506284
+    },
+    "122712232054976@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782494148891
+    },
+    "5653015830552@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782475378886
+    },
+    "237963418067037@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427125
+    },
+    "239947659382921@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782491032879
+    },
+    "13035846529160@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782502278061
+    },
+    "118108144566292@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782476374970
+    },
+    "61079484952600@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782477113261
+    },
+    "126147903885411@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782928774425
+    },
+    "54542527930508@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782508234071
+    },
+    "116591954006226@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427664
+    },
+    "58163000807538@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782477744245
+    },
+    "173830899278001@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782739982184
+    },
+    "152742643396720@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782482283147
+    },
+    "110458640035900@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782483343730
+    },
+    "118017832800298@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427142
+    },
+    "48031172943994@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782482321106
+    },
+    "117600616972350@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782482528623
+    },
+    "60379354898504@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782675781344
+    },
+    "35146103300264@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782491100442
+    },
+    "97663848599751@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782491339525
+    },
+    "116789371510973@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782483036968
+    },
+    "209027619377310@lid": {
+      "level": 2,
+      "xp": 40,
+      "messages": 28,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782486470712
+    },
+    "249099932680367@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782513064808
+    },
+    "25753362108585@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512443113
+    },
+    "267804481691877@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523521525
+    },
+    "234089307234498@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782517242861
+    },
+    "210333859864618@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782733510394
+    },
+    "61543391694858@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427167
+    },
+    "174771513864299@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782569140703
+    },
+    "44861470290151@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782690041976
+    },
+    "109131562246226@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782514367610
+    },
+    "269101847052377@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782488049428
+    },
+    "237009817845988@lid": {
+      "level": 2,
+      "xp": 40,
+      "messages": 28,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782517082005
+    },
+    "85157088370770@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512281691
+    },
+    "143684557402168@lid": {
+      "level": 2,
+      "xp": 0,
+      "messages": 19,
+      "commands": 1,
+      "patent": "Aprendiz",
+      "lastMessage": 1782521821118
+    },
+    "156328957882577@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512539808
+    },
+    "101933096394863@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782518355787
+    },
+    "180341985796331@lid": {
+      "level": 7,
+      "xp": 124,
+      "messages": 179,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782523516012
+    },
+    "81751061852281@lid": {
+      "level": 1,
+      "xp": 85,
+      "messages": 17,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782518795787
+    },
+    "42821646065713@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523515087
+    },
+    "87798342266919@lid": {
+      "level": 3,
+      "xp": 40,
+      "messages": 50,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782514999719
+    },
+    "139449652494357@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782513051839
+    },
+    "11670080516305@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782492031376
+    },
+    "219761111765162@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512252767
+    },
+    "26019163570285@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782493347831
+    },
+    "5158977188031@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427114
+    },
+    "122445927334036@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782493987329
+    },
+    "155796046409826@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523699575
+    },
+    "30744114114761@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782494380497
+    },
+    "243301777149982@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782494529833
+    },
+    "24804107235566@lid": {
+      "level": 3,
+      "xp": 20,
+      "messages": 46,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782514998166
+    },
+    "91530735943795@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512255408
+    },
+    "164167222821041@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782513053261
+    },
+    "90886541201439@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782495485652
+    },
+    "24812781080826@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512327149
+    },
+    "88502901465322@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782762735921
+    },
+    "44891585433762@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782513245275
+    },
+    "56101651394731@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523621471
+    },
+    "167315148664990@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782497518520
+    },
+    "227423501201516@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782513848211
+    },
+    "110853944786968@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512277221
+    },
+    "75402630430779@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782516763416
+    },
+    "182634995048578@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782513064680
+    },
+    "124640638812284@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512529132
+    },
+    "27016149618864@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782500664333
+    },
+    "161341268582512@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782500764350
+    },
+    "61899588821208@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782515329675
+    },
+    "250061720158326@lid": {
+      "level": 12,
+      "xp": 255,
+      "messages": 418,
+      "commands": 3,
+      "patent": "Aventureiro",
+      "lastMessage": 1782744460529
+    },
+    "243486024569069@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512216227
+    },
+    "79728216113177@lid": {
+      "level": 9,
+      "xp": 23,
+      "messages": 229,
+      "commands": 4,
+      "patent": "Explorador",
+      "lastMessage": 1782521828105
+    },
+    "137259286265934@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512209753
+    },
+    "60074428993565@lid": {
+      "level": 2,
+      "xp": 30,
+      "messages": 26,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782940365545
+    },
+    "196667190079622@lid": {
+      "level": 2,
+      "xp": 20,
+      "messages": 24,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782523927875
+    },
+    "190104714907653@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782506738447
+    },
+    "93888773664927@lid": {
+      "level": 2,
+      "xp": 5,
+      "messages": 21,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782571086943
+    },
+    "233045730828519@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782513053495
+    },
+    "221874436972560@lid": {
+      "level": 1,
+      "xp": 80,
+      "messages": 16,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782524247407
+    },
+    "14882112020675@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512926452
+    },
+    "224619038539908@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782513065071
+    },
+    "85165074333750@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782762029445
+    },
+    "22871439077451@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782509761131
+    },
+    "79143949594776@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512193170
+    },
+    "80806219374638@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427249
+    },
+    "147245068501240@lid": {
+      "level": 3,
+      "xp": 50,
+      "messages": 52,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782525313758
+    },
+    "146858554978539@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512393474
+    },
+    "191500327592139@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523524697
+    },
+    "57884079579188@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782762019935
+    },
+    "236430030835769@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512228671
+    },
+    "7632895082723@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782512540007
+    },
+    "92651202322639@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782514532223
+    },
+    "10758893137981@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782514848344
+    },
+    "250689322275021@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782515155091
+    },
+    "269286362853547@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782568940328
+    },
+    "224356709986351@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782516439839
+    },
+    "38612477435910@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782514059369
+    },
+    "43220960592126@lid": {
+      "level": 3,
+      "xp": 25,
+      "messages": 47,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782568049433
+    },
+    "2547620257890@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782515466390
+    },
+    "79367254339744@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782515466005
+    },
+    "118533228912762@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782550599201
+    },
+    "221719818174687@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782522256791
+    },
+    "115930294169725@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782522882142
+    },
+    "182725742973107@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782522274881
+    },
+    "23536588583060@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782683685494
+    },
+    "10888513908871@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782522452494
+    },
+    "249572697886893@lid": {
+      "level": 5,
+      "xp": 131,
+      "messages": 119,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782523388549
+    },
+    "266048024662147@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782522479568
+    },
+    "3436175188188@lid": {
+      "level": 2,
+      "xp": 45,
+      "messages": 29,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782763587086
+    },
+    "76932108570795@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782522156241
+    },
+    "72285054615748@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782741302846
+    },
+    "132002263089381@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523516388
+    },
+    "141983448330417@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523642842
+    },
+    "74092749316120@lid": {
+      "level": 1,
+      "xp": 50,
+      "messages": 10,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523518965
+    },
+    "90860788150470@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782524042179
+    },
+    "160266939580552@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523628417
+    },
+    "117485105864820@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782523848684
+    },
+    "242193860190381@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782524531969
+    },
+    "15672520265910@lid": {
+      "level": 2,
+      "xp": 30,
+      "messages": 26,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782684966890
+    },
+    "191560759169024@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782525936167
+    },
+    "219507926806663@lid": {
+      "level": 1,
+      "xp": 70,
+      "messages": 14,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782526752687
+    },
+    "195172373663777@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782527244675
+    },
+    "223622220255333@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782526663375
+    },
+    "24293090045961@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782527117434
+    },
+    "212507096522865@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782667599309
+    },
+    "74767478567142@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782589201791
+    },
+    "201382896361602@lid": {
+      "level": 2,
+      "xp": 0,
+      "messages": 20,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782529206740
+    },
+    "112567502528651@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782527700328
+    },
+    "232237773627428@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782527731907
+    },
+    "162582396665894@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766465385
+    },
+    "101005266022577@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782530622807
+    },
+    "122037318213795@lid": {
+      "level": 2,
+      "xp": 90,
+      "messages": 38,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782539748653
+    },
+    "197066722648079@lid": {
+      "level": 1,
+      "xp": 60,
+      "messages": 12,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782697821935
+    },
+    "104148963950819@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782530289011
+    },
+    "108388449009893@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782530619726
+    },
+    "47447208378561@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782753528559
+    },
+    "90130358485223@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782530865802
+    },
+    "177520259420323@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782531147070
+    },
+    "21157730328784@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782538986192
+    },
+    "76081788911780@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782690051520
+    },
+    "24189809463440@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782533060186
+    },
+    "60984710406335@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782568220842
+    },
+    "101220266041530@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782732328853
+    },
+    "277605714514090@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782588879130
+    },
+    "108538772848700@lid": {
+      "level": 2,
+      "xp": 15,
+      "messages": 23,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782569492921
+    },
+    "192230287528114@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782566973506
+    },
+    "37800644714672@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782539123064
+    },
+    "234445772746935@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766466392
+    },
+    "260215610040375@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782566985746
+    },
+    "4055069925525@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782570476656
+    },
+    "95288194818110@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782567424863
+    },
+    "64253499322456@lid": {
+      "level": 2,
+      "xp": 40,
+      "messages": 28,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782616194349
+    },
+    "241446636499092@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782590647898
+    },
+    "118662077919288@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782921860802
+    },
+    "199153992917088@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782652440227
+    },
+    "9067414171889@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782663513361
+    },
+    "180836007714881@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782941268670
+    },
+    "59644831617183@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782677275204
+    },
+    "194197684523064@lid": {
+      "level": 4,
+      "xp": 24,
+      "messages": 71,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782877929482
+    },
+    "251367960613005@lid": {
+      "level": 7,
+      "xp": 119,
+      "messages": 178,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782939245187
+    },
+    "243203143929880@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766433703
+    },
+    "213932455256292@lid": {
+      "level": 16,
+      "xp": 248,
+      "messages": 684,
+      "commands": 0,
+      "patent": "Veterano",
+      "lastMessage": 1782920034243
+    },
+    "159859404181661@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766431013
+    },
+    "201026380525569@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782683634289
+    },
+    "89838518800393@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 8,
+      "commands": 1,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427088
+    },
+    "120341041004575@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782682893324
+    },
+    "23424869126316@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782683632000
+    },
+    "95790739521551@lid": {
+      "level": 1,
+      "xp": 40,
+      "messages": 8,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782689467773
+    },
+    "191658905829487@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782684146513
+    },
+    "172692699394079@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782688712407
+    },
+    "158682532856021@lid": {
+      "level": 9,
+      "xp": 23,
+      "messages": 211,
+      "commands": 22,
+      "patent": "Explorador",
+      "lastMessage": 1782836893110
+    },
+    "102702012977226@lid": {
+      "level": 1,
+      "xp": 90,
+      "messages": 18,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766428389
+    },
+    "67057911619706@lid": {
+      "level": 1,
+      "xp": 85,
+      "messages": 17,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782688877694
+    },
+    "254116790067215@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782688547650
+    },
+    "42748463870173@lid": {
+      "level": 1,
+      "xp": 95,
+      "messages": 19,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782688576639
+    },
+    "184065202340083@lid": {
+      "level": 3,
+      "xp": 5,
+      "messages": 43,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782692874570
+    },
+    "157780371620056@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782844535619
+    },
+    "169720414220505@lid": {
+      "level": 4,
+      "xp": 69,
+      "messages": 80,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782777858793
+    },
+    "280028310962416@lid": {
+      "level": 1,
+      "xp": 55,
+      "messages": 11,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782692711886
+    },
+    "200802907984103@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782695998904
+    },
+    "73890768375843@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782696410731
+    },
+    "41666215944289@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782697403630
+    },
+    "20947276923132@lid": {
+      "level": 4,
+      "xp": 94,
+      "messages": 85,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782875713225
+    },
+    "17932193149075@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782696850311
+    },
+    "28974604361909@lid": {
+      "level": 10,
+      "xp": 84,
+      "messages": 288,
+      "commands": 0,
+      "patent": "Aventureiro",
+      "lastMessage": 1782782075913
+    },
+    "209608043925579@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782699094414
+    },
+    "155362321785076@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766429598
+    },
+    "182910376235032@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782698019874
+    },
+    "69183668805684@lid": {
+      "level": 2,
+      "xp": 15,
+      "messages": 23,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782700022528
+    },
+    "54675403489519@lid": {
+      "level": 1,
+      "xp": 90,
+      "messages": 18,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766431429
+    },
+    "140716147753071@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782748183648
+    },
+    "153795011018810@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782698516902
+    },
+    "78340857827455@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782698576821
+    },
+    "272094801747971@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782698699702
+    },
+    "254996570447893@lid": {
+      "level": 1,
+      "xp": 45,
+      "messages": 9,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782762020149
+    },
+    "207675174441013@lid": {
+      "level": 1,
+      "xp": 95,
+      "messages": 19,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782699723400
+    },
+    "226912383303829@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782701482470
+    },
+    "120817765593252@lid": {
+      "level": 2,
+      "xp": 20,
+      "messages": 23,
+      "commands": 1,
+      "patent": "Aprendiz",
+      "lastMessage": 1782836862490
+    },
+    "176150131249278@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782702003619
+    },
+    "166868824395848@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782700039360
+    },
+    "71369471615183@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782701275322
+    },
+    "188643687800986@lid": {
+      "level": 1,
+      "xp": 65,
+      "messages": 13,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782740989186
+    },
+    "273181864656972@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782700883792
+    },
+    "57325415084186@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782701462013
+    },
+    "13546444349648@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782701009836
+    },
+    "121251473445110@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782701139549
+    },
+    "121964588986414@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782742780631
+    },
+    "113164519792864@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782701270451
+    },
+    "225193876299998@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782701271115
+    },
+    "20814015537238@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782763881218
+    },
+    "163410889199781@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782702207454
+    },
+    "236042980446421@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782739946755
+    },
+    "139067417174133@lid": {
+      "level": 3,
+      "xp": 75,
+      "messages": 57,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782767862373
+    },
+    "226311087870146@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782704805790
+    },
+    "231456492257498@lid": {
+      "level": 5,
+      "xp": 101,
+      "messages": 113,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782788571101
+    },
+    "76317945028733@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782739949160
+    },
+    "238182343958707@lid": {
+      "level": 1,
+      "xp": 70,
+      "messages": 14,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782769492717
+    },
+    "75905191932155@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782711670557
+    },
+    "152991868952742@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427648
+    },
+    "197350274392317@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427956
+    },
+    "141837721428163@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782762021303
+    },
+    "226835140972739@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766507003
+    },
+    "207211502518436@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782762027127
+    },
+    "45643255017672@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782743699935
+    },
+    "2006437650609@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782907732760
+    },
+    "200421058580524@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782865210051
+    },
+    "71919948791893@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782741235198
+    },
+    "19190081679604@lid": {
+      "level": 2,
+      "xp": 40,
+      "messages": 28,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782755024709
+    },
+    "56750124331111@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782712592425
+    },
+    "250947087429791@lid": {
+      "level": 8,
+      "xp": 157,
+      "messages": 220,
+      "commands": 1,
+      "patent": "Explorador",
+      "lastMessage": 1782783314855
+    },
+    "107873052954676@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782741065330
+    },
+    "235025693962421@lid": {
+      "level": 3,
+      "xp": 20,
+      "messages": 46,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782769515824
+    },
+    "106842344714287@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782755551171
+    },
+    "234029194457259@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782739908802
+    },
+    "159820715937952@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782768479676
+    },
+    "115788677693508@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782724035764
+    },
+    "63935604588571@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766429139
+    },
+    "175479613034609@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782739913025
+    },
+    "49014200393960@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782739895483
+    },
+    "159511511855146@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782770077352
+    },
+    "133165796614370@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782749004696
+    },
+    "44470376595645@lid": {
+      "level": 1,
+      "xp": 85,
+      "messages": 17,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782741024365
+    },
+    "124232499519627@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782744692359
+    },
+    "16802616713312@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782737110299
+    },
+    "227522218303632@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782728900289
+    },
+    "170034232057972@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782740045769
+    },
+    "231585290936437@lid": {
+      "level": 2,
+      "xp": 40,
+      "messages": 28,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782780052331
+    },
+    "93983279714463@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782732297940
+    },
+    "47356376563751@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782742010091
+    },
+    "35932535271509@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782734736599
+    },
+    "185328560275513@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782783472666
+    },
+    "262255702720641@lid": {
+      "level": 2,
+      "xp": 45,
+      "messages": 29,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782742130004
+    },
+    "145535218511979@lid": {
+      "level": 4,
+      "xp": 54,
+      "messages": 77,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782748963422
+    },
+    "262977274028040@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782736616131
+    },
+    "160194227081436@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782758950329
+    },
+    "98960777728005@lid": {
+      "level": 5,
+      "xp": 86,
+      "messages": 110,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782834034645
+    },
+    "152716923944984@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766427365
+    },
+    "51621513928723@lid": {
+      "level": 5,
+      "xp": 1,
+      "messages": 93,
+      "commands": 0,
+      "patent": "Explorador",
+      "lastMessage": 1782839622667
+    },
+    "272194240286829@lid": {
+      "level": 2,
+      "xp": 5,
+      "messages": 21,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782766426462
+    },
+    "93094154338536@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782809601598
+    },
+    "275132081811538@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782766429122
+    },
+    "261086850846764@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782847312674
+    },
+    "225177166176342@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782770723979
+    },
+    "275123022086211@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782773373591
+    },
+    "197998697005192@lid": {
+      "level": 2,
+      "xp": 95,
+      "messages": 39,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782778496921
+    },
+    "172490903023657@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782830883069
+    },
+    "252337985716469@lid": {
+      "level": 2,
+      "xp": 35,
+      "messages": 27,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782835039711
+    },
+    "149096182620171@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782858790999
+    },
+    "281088714899632@lid": {
+      "level": 3,
+      "xp": 85,
+      "messages": 58,
+      "commands": 1,
+      "patent": "Aprendiz",
+      "lastMessage": 1782927204674
+    },
+    "174831626674183@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782847312684
+    },
+    "1323151933685@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782851670344
+    },
+    "1654267113563@lid": {
+      "level": 2,
+      "xp": 50,
+      "messages": 30,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782940316561
+    },
+    "208516702806088@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782858933032
+    },
+    "51548801515614@lid": {
+      "level": 2,
+      "xp": 20,
+      "messages": 24,
+      "commands": 0,
+      "patent": "Aprendiz",
+      "lastMessage": 1782933319263
+    },
+    "48782976786646@lid": {
+      "level": 1,
+      "xp": 20,
+      "messages": 4,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782934781395
+    },
+    "252372982976666@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782917226477
+    },
+    "242713299546262@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782910502954
+    },
+    "33965289300042@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782872905162
+    },
+    "161427000152215@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782878714359
+    },
+    "139191887384779@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782873349996
+    },
+    "276329639493827@lid": {
+      "level": 1,
+      "xp": 35,
+      "messages": 7,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782937457162
+    },
+    "197688956035076@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782868553245
+    },
+    "114276748517560@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782901033584
+    },
+    "14453185765461@lid": {
+      "level": 1,
+      "xp": 75,
+      "messages": 14,
+      "commands": 1,
+      "patent": "Iniciante",
+      "lastMessage": 1782918419768
+    },
+    "126350153240822@lid": {
+      "level": 1,
+      "xp": 65,
+      "messages": 13,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782907930403
+    },
+    "261461016318149@lid": {
+      "level": 1,
+      "xp": 25,
+      "messages": 5,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782874292431
+    },
+    "44118659059959@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782874528576
+    },
+    "91831366889662@lid": {
+      "level": 1,
+      "xp": 30,
+      "messages": 6,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782910325582
+    },
+    "243344810741767@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782875118445
+    },
+    "140738260148376@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782878681179
+    },
+    "24348471632056@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782876156251
+    },
+    "127775964954847@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782877151734
+    },
+    "99974624886963@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782879355872
+    },
+    "27501413830717@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782894056177
+    },
+    "143156158976243@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782897344406
+    },
+    "206661008543873@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782898420265
+    },
+    "79517259456551@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782899928945
+    },
+    "73801127690390@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782906805901
+    },
+    "218227976196249@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782908843302
+    },
+    "10128271093895@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782909711395
+    },
+    "40085600878797@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782910922696
+    },
+    "244096614551715@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782911281956
+    },
+    "245402368503948@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782912040898
+    },
+    "249396688081100@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782912045570
+    },
+    "94863563481272@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782912284408
+    },
+    "167469733941449@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782912798952
+    },
+    "126191138812113@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782912974421
+    },
+    "165009036427464@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782912997355
+    },
+    "78422512554196@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782913032323
+    },
+    "108057585520862@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782913163298
+    },
+    "136232889770218@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782913712471
+    },
+    "18245541175398@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782913745103
+    },
+    "43383582109782@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782914362017
+    },
+    "88656983367869@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782914693432
+    },
+    "98441438969948@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782915602241
+    },
+    "164046896644248@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782916991184
+    },
+    "247592768299130@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782917830612
+    },
+    "89658180513873@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782917886842
+    },
+    "37435740270657@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918059395
+    },
+    "193377211560105@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918227109
+    },
+    "212004618940658@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918334549
+    },
+    "228879058915417@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918384526
+    },
+    "275445144629477@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918394639
+    },
+    "27381121155118@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918445523
+    },
+    "119919932911817@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918609093
+    },
+    "225147252379860@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918797466
+    },
+    "28708316381346@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782918869823
+    },
+    "55345653264530@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782919133963
+    },
+    "20208475447519@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782919145149
+    },
+    "183623156261086@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782919317775
+    },
+    "215247285678128@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782919545288
+    },
+    "269286631280670@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782919691271
+    },
+    "69991625945305@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782919818113
+    },
+    "144775428763800@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782919915007
+    },
+    "267834781356104@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782920061225
+    },
+    "219765406736555@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782920234215
+    },
+    "109118543151171@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782920462074
+    },
+    "278666873450650@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782920549126
+    },
+    "180939103682583@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782920796356
+    },
+    "19835048214530@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782920815130
+    },
+    "21664653951183@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782920853430
+    },
+    "247876320006191@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782921717736
+    },
+    "246531961688196@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782933412931
+    },
+    "255199155327214@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922368884
+    },
+    "22355975917793@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922398859
+    },
+    "16136796164241@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922542532
+    },
+    "8135188209912@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922547622
+    },
+    "117605616611378@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922561679
+    },
+    "170175882117184@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922569862
+    },
+    "30361862045698@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922588693
+    },
+    "15612961103975@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922594377
+    },
+    "54675688652889@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922682687
+    },
+    "141700248953037@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782922765207
+    },
+    "47915343056938@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923015333
+    },
+    "193501866229889@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923170044
+    },
+    "99522982211724@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923292291
+    },
+    "129837633126409@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923573253
+    },
+    "27458497732837@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923650015
+    },
+    "185964215443604@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923670759
+    },
+    "253210602270902@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923701451
+    },
+    "95164328599571@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923710748
+    },
+    "174419343372425@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923737200
+    },
+    "86041549619203@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923758383
+    },
+    "28231524720661@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923774043
+    },
+    "270665148043402@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923918057
+    },
+    "180345743884452@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923969762
+    },
+    "93356164120639@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923985476
+    },
+    "54147357368447@lid": {
+      "level": 1,
+      "xp": 10,
+      "messages": 2,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782923987173
+    },
+    "141326335115273@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782924427415
+    },
+    "194725764169862@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782924694892
+    },
+    "151703261282412@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782925331698
+    },
+    "118944958554266@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782925425161
+    },
+    "224863063158933@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782925436625
+    },
+    "240836382089425@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782925668044
+    },
+    "129910647554206@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782925904476
+    },
+    "176021416485118@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782926237636
+    },
+    "127114523193543@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782926434370
+    },
+    "107847383834757@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782926576581
+    },
+    "169106452009155@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782926735125
+    },
+    "39544569237506@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782926901368
+    },
+    "50238752559272@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782926930142
+    },
+    "110380709867591@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782927077127
+    },
+    "192136167350288@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782927208751
+    },
+    "223849652195386@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782927514987
+    },
+    "4458981408999@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782927650202
+    },
+    "79749674201169@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782927682230
+    },
+    "238332097368306@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782928036794
+    },
+    "69570517815443@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782928727831
+    },
+    "234419617050846@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782928913989
+    },
+    "54146803712089@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782928944624
+    },
+    "9969340530866@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782929113168
+    },
+    "99463624454305@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782929407876
+    },
+    "176957366992963@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782929526298
+    },
+    "153824941617387@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782929615721
+    },
+    "61684957884633@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782930182053
+    },
+    "120444304756927@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782930700537
+    },
+    "88567359484109@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782931122124
+    },
+    "123274889531440@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782932022152
+    },
+    "233702726623339@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782932313649
+    },
+    "253833372520687@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782932418895
+    },
+    "258269285240869@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782933037940
+    },
+    "242004747407599@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782933527743
+    },
+    "135033906008114@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782935727238
+    },
+    "19306666586344@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782936163622
+    },
+    "210007358439472@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782936520330
+    },
+    "14616008618068@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782937305763
+    },
+    "140115355648087@lid": {
+      "level": 1,
+      "xp": 15,
+      "messages": 3,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782938060385
+    },
+    "68840474017958@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782938711276
+    },
+    "32186770178133@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782938753027
+    },
+    "106176691876075@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782939048676
+    },
+    "267268063793184@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782939728564
+    },
+    "94210929774623@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782939809430
+    },
+    "274977479749830@lid": {
+      "level": 1,
+      "xp": 5,
+      "messages": 1,
+      "commands": 0,
+      "patent": "Iniciante",
+      "lastMessage": 1782940988556
+    }
+  },
+  "patents": [
+    {
+      "name": "Iniciante",
+      "minLevel": 1
+    },
+    {
+      "name": "Aprendiz",
+      "minLevel": 2
+    },
+    {
+      "name": "Explorador",
+      "minLevel": 5
+    },
+    {
+      "name": "Aventureiro",
+      "minLevel": 10
+    },
+    {
+      "name": "Veterano",
+      "minLevel": 15
+    },
+    {
+      "name": "Mestre",
+      "minLevel": 20
+    },
+    {
+      "name": "Lenda",
+      "minLevel": 25
+    },
+    {
+      "name": "Herói",
+      "minLevel": 30
+    },
+    {
+      "name": "Conquistador",
+      "minLevel": 35
+    },
+    {
+      "name": "Imperador",
+      "minLevel": 40
+    },
+    {
+      "name": "Deus",
+      "minLevel": 50
+    },
+    {
+      "name": "Titã",
+      "minLevel": 60
+    },
+    {
+      "name": "Soberano",
+      "minLevel": 70
+    },
+    {
+      "name": "Celestial",
+      "minLevel": 80
+    },
+    {
+      "name": "Imortal",
+      "minLevel": 90
+    },
+    {
+      "name": "Divindade",
+      "minLevel": 100
+    },
+    {
+      "name": "Cosmico",
+      "minLevel": 120
+    },
+    {
+      "name": "Eterno",
+      "minLevel": 140
+    },
+    {
+      "name": "Supremo",
+      "minLevel": 160
+    },
+    {
+      "name": "Omnipotente",
+      "minLevel": 180
+    },
+    {
+      "name": "Transcendente",
+      "minLevel": 200
+    },
+    {
+      "name": "Absoluto",
+      "minLevel": 250
+    },
+    {
+      "name": "Infinito",
+      "minLevel": 300
+    }
+  ],
+  "settings": {
+    "xpPerMessage": 10,
+    "xpCooldown": 30000,
+    "levelUpNotification": true
+  }
+}
